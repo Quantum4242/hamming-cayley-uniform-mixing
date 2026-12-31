@@ -1,0 +1,19 @@
+graph/EighthClockLaw.lean:87:31: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/EighthClockLaw.lean:87:69: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+graph/EighthClockLaw.lean:99:29: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/EighthClockLaw.lean:99:67: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+'EighthClock.corr_conj' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.retained_necessary' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.retained_sufficient' depends on axioms: [propext, choice, Quot.sound]

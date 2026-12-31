@@ -1,0 +1,34 @@
+graph/EighthClockTranslation.lean:25:0: warning: automatically included section variable(s) unused in theorem `EighthClock.globalFactor_unit`:
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/EighthClockTranslation.lean:51:0: warning: automatically included section variable(s) unused in theorem `EighthClock.bicharacter_sum`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/EighthClockTranslation.lean:82:0: warning: automatically included section variable(s) unused in theorem `EighthClock.displacement_torsion`:
+  [Fintype G]
+  [DecidableEq G]
+  ba
+  bs
+  bu
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] ba bs bu in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/EighthClockTranslation.lean:92:0: warning: automatically included section variable(s) unused in theorem `EighthClock.phase_time_add`:
+  [Fintype G]
+  [DecidableEq G]
+  [AddCommGroup G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] [AddCommGroup G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'EighthClock.half_phase' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.displacement_torsion' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.half_shift_corr' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,16 @@
+graph/WalshPermutationIncidenceGlobal.lean:67:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/WalshPermutationIncidenceGlobal.lean:151:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'NaturalClock.threeNonzero_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walshRow_empty_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_incidence_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walshColumn_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_row_singleton_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.unit_sum_lower_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.unit_sum_upper_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_even_three_row_case' depends on axioms: [propext, Classical.choice, Quot.sound]

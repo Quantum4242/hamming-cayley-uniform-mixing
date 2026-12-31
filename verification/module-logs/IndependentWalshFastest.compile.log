@@ -1,0 +1,6 @@
+'NaturalClock.IndependentWalsh.singleAxisReps_direction' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.singleAxisReps_disjoint' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.singleAxis_walsh' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.singleton_construct_actual' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.fastest_clock_bound' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.fastest_clock_attained' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ThinQuotient.independent_lift' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.circuit_lift' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.independent_equiv' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.circuit_equiv' depends on axioms: [propext, choice, Quot.sound]

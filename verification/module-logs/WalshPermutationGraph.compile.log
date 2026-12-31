@@ -1,0 +1,13 @@
+graph/WalshPermutationGraph.lean:127:40: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.walsh_ch_root4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walshSign_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walshCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_lam_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_ordinary_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]

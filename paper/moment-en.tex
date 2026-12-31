@@ -1,0 +1,18 @@
+\section{Moment realization for inverse design}\label{app:moment}
+For $d\ge4$ let $M$ be the binary symmetric matrix with $M_{ii}=L_i\bmod2$, $M_{ij}=B_{ij}$ off diagonal, and $Q_M(p)=\sum_i p_iL_i+2\sum_{i<j}p_ip_jB_{ij}\pmod4$. Put $s=\dim\ker M$, and $\epsilon=1$ if $Q_M$ vanishes on $\ker M$, zero otherwise.
+\begin{theorem}
+The following analytic formula gives the number of subsets of $V\setminus\{0\}$ with prescribed moments $(L,B)$ is
+\[
+ \frac{2^{2^d-1}}{4^d2^{\binom d2}}
+ [1+2^{d-2^{d-2}}(\epsilon 2^s-1)].
+\]
+In particular every syndrome is realized for $d\ge5$.
+\end{theorem}
+\begin{proof}
+For a uniform random subset, the character expectation with index $(\alpha,\beta)\in\Z_4^d\times\F_2^{\binom d2}$ is
+$\prod_{r\ne0}(1+\ii^{\alpha\cdot_{\Z}r+2\sum\beta_{ij}r_ir_j})/2$.
+Write $\alpha=p+2u$. Its local exponent is $[p\cdot r]+2Q(r)$ with binary quadratic $Q=u\cdot r+\sum(\beta_{ij}+p_ip_j)r_ir_j$. At $p=0$ only the trivial character survives. For $p\ne0$ the product is zero unless $Q$ vanishes on $p^\perp$, which in coordinates with first coordinate $p\cdot r$ is equivalent to $Q=(p\cdot r)(q\cdot r)$ for a unique $q\in V$. On the odd coset the factors correspond to $\pm\ii$, either all the same or equally many. For $d\ge4$ the product is in both cases $2^{-2^{d-2}}$ (the constant-sign phase is an integer multiple of $2\pi$). Summing the character values at $(L,B)$ over all such $q$ yields $2^d\ii^{Q_M(p)}$ if $Mp=0$ and zero otherwise, since the exponent is $Q_M(p)+2p^TMq$. The restriction of $Q_M$ to the radical is additive, because its polarization is $2p^TMq$. Its sign-character sum excluding $p=0$ is $\epsilon2^s-1$. Fourier inversion on the moment group gives the displayed count; its bracket is at least $1-2^{d-2^{d-2}}>0$ for $d\ge5$. This is an exact image and enumeration formula, not a polynomial-time algorithm for listing a subset.
+\end{proof}
+
+\paragraph{Independent machine-checked existence proof.}
+The weaker statement that every prescribed syndrome is attained for $d\ge5$ has a second, independent proof, included as an accompanying mathematical note. In dimension five, realize the prescribed binary Gram matrix with basis vectors and pair sums, then use the symmetric difference with supports of quadratic Boolean functions to adjust the high bits of the first moments. The corresponding quadratic correction characters have bias at most $1/8$ because their polar forms contain three complementary symplectic pairs. Gram-column linear shifts kill the bias outside the Gram radical. In rank at least two, at most seven nontrivial biases remain, so all targets occur. Ranks zero and one have a direct quadratic-support construction. For each higher dimension, a subset of at most six vectors realizes the new cardinality residue and prescribed xor in the last-bit-one fibre; induction realizes the residual moments in the disjoint last-bit-zero fibre. This construction proves the ordinary zero-free subset existence theorem, not the stronger count. Its complete proof and phase-linear consequence are Lean-certified by \texttt{InvolutionMomentComplete}. The original count above remains analytic.

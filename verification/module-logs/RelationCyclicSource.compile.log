@@ -1,0 +1,47 @@
+graph/RelationCyclicSource.lean:25:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.axisC_inj`:
+  [∀ (i : ι), NeZero (orders i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : ι), NeZero (orders i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationCyclicSource.lean:40:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.source_zero`:
+  [∀ (i : ι), NeZero (orders i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : ι), NeZero (orders i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationCyclicSource.lean:47:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.axisC_neg`:
+  [Fintype ι]
+  [∀ (i : ι), NeZero (orders i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [∀ (i : ι), NeZero (orders i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationCyclicSource.lean:64:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.cyclicB_add`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationCyclicSource.lean:69:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.cyclicB_symm`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationCyclicSource.lean:74:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.cyclicB_neg`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationCyclicSource.lean:87:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'RelationKernel.axisC_inj' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.source_zero' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.source_symm' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.cyclicB_sum' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.source_spectrum' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.source_evolution' depends on axioms: [propext, choice, Quot.sound]

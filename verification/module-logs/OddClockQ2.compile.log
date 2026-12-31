@@ -1,0 +1,5 @@
+'NaturalClock.pow_odd_of_sq_one' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.fullPhase_odd_flat_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.exponent_four_graph_odd' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.mixed_graph_Q2_odd' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.Q2_double_Gram_odd' depends on axioms: [propext, choice, Quot.sound]

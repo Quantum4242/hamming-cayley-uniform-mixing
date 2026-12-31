@@ -1,0 +1,8 @@
+'NaturalClock.involution_augmented_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.involution_augmented_high_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.completedBlock_no_invol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.involAugmentedBlock_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.involAugmentedBlock_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.involAugmentedBlock_every_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.involAugmentedBlock_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.involAugmentedBlock_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

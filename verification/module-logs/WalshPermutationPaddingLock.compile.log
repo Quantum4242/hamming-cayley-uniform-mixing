@@ -1,0 +1,3 @@
+'NaturalClock.completedParity_cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_prob_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.completedParity_forces_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]

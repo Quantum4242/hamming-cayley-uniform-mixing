@@ -1,0 +1,40 @@
+graph/CrossBlockInteracting.lean:17:0: warning: automatically included section variable(s) unused in theorem `CrossBlock.cross_ne_zero`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CrossBlockInteracting.lean:20:0: warning: automatically included section variable(s) unused in theorem `CrossBlock.cross_torsion`:
+  [Fintype K]
+  [DecidableEq K]
+  [Nontrivial K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] [Nontrivial K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CrossBlockInteracting.lean:33:21: warning: This simp argument is unused:
+  cross_ne_zero (K := K)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [explicitConn, Ne.symm (cross_ne_zero (K := K)), goodProduct, product_nonzero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/CrossBlockInteracting.lean:43:0: warning: automatically included section variable(s) unused in theorem `CrossBlock.product_uniform_corr`:
+  [Nontrivial K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CrossBlockInteracting.lean:71:27: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CrossBlock.cross_not_in_product' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.explicit_borel_locks' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.half_explicit' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.canonical_char' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.explicit_borel_exists' depends on axioms: [propext, choice, Quot.sound]

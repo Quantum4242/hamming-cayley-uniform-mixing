@@ -1,0 +1,177 @@
+\documentclass[11pt,a4paper]{article}
+\input{common}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\title{\textbf{Uniform mixing on Hamming quotients and exponent-four Cayley graphs}}
+\author{}
+\date{31 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study structural constraints on the physical observation clocks of ordinary Cayley quantum walks. At the natural clocks of binary, ternary and quaternary Hamming quotients, checking the zero coset suffices; the quaternary single-generator criterion is corrected. For groups of exponent four, two binary Gram matrices govern the odd quarter clocks, and a low-density quotient supplies an all-time classification. Independent parity directions admit a common dyadic Walsh-valuation criterion and a sharp fastest mixing time. With dependent directions, a Walsh permutation criterion gives faster-clock tests, a full classification for even-multiplicity graphs on $\Z_4^3$, and arbitrary-dimensional constructions. At odd eighth clocks, a translation reduces arbitrary random observation laws to two equally weighted times; its combination with rank-one interference yields a linear inverse-design principle for involutions. A separate interacting-block family exhibits exact random mixing and excludes instantaneous mixing at every real time. Main structural endpoints and the ordinary moment-existence theorem are verified in Lean; the stronger moment count and additional extensions are identified as analytic. These results address specified structural classes of nonlinear Cayley graphs, not universal all-time structural classification or general rationality of mixing times.
+\end{abstract}
+\section{Setting and contribution}
+For $G$ a finite abelian group of order $n$ and $S=-S\subseteq G\setminus\{0\}$, let $A_{xy}=\mathbf1_{y-x\in S}$, $U(t)=\exp(\ii tA)$, and $M(t)_{xy}=|U(t)_{xy}|^2$. Translation invariance gives $M(t)_{xy}=p_t(y-x)$ with $p_t(g)=|U(t)_{0g}|^2$ and $\sum_g p_t(g)=1$. Instantaneous uniform mixing (IUM) is $M(t)=J/n$ at a positive time. Uniform average mixing (UAM) is the existence of a Borel probability law on observation times, common to all starting vertices, satisfying $\int p_t(g)\dd\mu(t)=1/n$ for every $g$. Arbitrarily accurate versions use entrywise error below each prescribed $\varepsilon>0$; finite random-time laws are allowed in the latter case. Unless otherwise specified, existence uses positive observation times; the all-time and support statements are valid on the real line. Admission of time zero is a separate choice. Neither notion means the Cesaro average of \cite{GodsilAverage}.
+
+Godsil and Zhan \cite[Sec.~12]{GodsilZhan} ask whether checking the zero coset is sufficient at natural Hamming clocks (Q1), and for a mixing characterization on nonlinear Cayley graphs over $\Z_q^d$ (Q2). Linearity refers here to scalar closure of $S\cup\{0\}$, rather than the unitary dynamics. Their Q3 concerns integral spectra and Q4 concerns rational multiples of $\pi$ as mixing times. Earlier nonintegral examples \cite{QWM07} are not a contribution of this paper. Mullin's Hamming quotient and weight-enumerator methods \cite{Mullin,Zhan,GodsilZhan}, Fourier and complex Hadamard methods \cite{Chan}, and modern moment methods \cite{CoutinhoGuo,Kang} inform the framework. Cao--Luo \cite[Sec.~2.3]{Cao} already give general abelian Laurent autocorrelations and common-factor necessity. We credit this directly, and cite the withdrawn earlier Cao preprint \cite{CaoEarlier} only for historical context. The general spectral existence problem for finite algebraic Hamiltonians was already addressed in \cite{QWM06}; its theorem applies to every ordinary Cayley adjacency matrix. We do not present that general oracle as a new result. Instead the present paper follows a narrower structural question: which relations in the input connection set force a particular time, and which ensure or prevent flat probabilities at that time? Natural-clock quotient conditions provide the first layer; quarter-clock locking from dependent parity cuts, faster-clock Walsh permutations, and finally interference between distinct low spectral rows provide successive layers for exponent four. All four existence notions in an integral-spectrum class coincide in pairs (instantaneous and its approximation, random-time and its approximation), by compactness, but single-time and random-time feasibility can differ. Q1 is settled in the stated Hamming setting, while Q2 is structurally resolved on the specified classes rather than universally. Godsil--Zhan already construct arbitrarily fast mixing families; the contribution considered here is input-dependent rigidity and classification, including dependent and nonlinear directions, rather than fast-clock existence in isolation. The complement-clock rigidity theorems on regular products form a separate research question.
+
+
+
+\section{Hamming quotients at natural clocks}
+Let $C\le\Z_q^d$, $q=2,3,4$, have minimum nonzero weight at least three. The natural clocks and relative single-coordinate phases are
+\[
+ (\tau_2,\tau_3,\tau_4)=(\pi/4,2\pi/9,\pi/4),\quad
+ (\xi_2,\xi_3,\xi_4)=(\ii,e^{2\pi\ii/3},-1).
+\]
+The complete-graph amplitude is flat at these clocks and its off-diagonal to diagonal ratio is $\xi_q$. The product and quotient readout \cite[Cor.~3.5 in the preprint; Cor.~6 in the journal]{GodsilZhan} yields IUM iff
+$\left|\sum_{c\in C}\xi_q^{\wt(v+c)}\right|^2=|C|$ for every coset representative $v$.
+\begin{theorem}[Zero-coset test]\label{th:q1}
+Checking $v=0$ is sufficient. For $q=2,3$ the criterion is nondegeneracy of the ordinary dot product on $C$ (the classical complementary-dual, or LCD, condition \cite{Massey}). For $q=4$ put $A_0=C\bmod2$, $T_0=\{z\in\F_2^d:2z\in C\}$. The criterion is $A_0=T_0$ and nondegeneracy on $A_0$.
+\end{theorem}
+\begin{proof}
+For binary vectors $Q(x)=\ii^{\wt(x)}$ has polarization $Q(x+h)=Q(x)Q(h)(-1)^{x\cdot h}$. In the ternary case $Q(x)=\xi_3^{\sum_jx_j^2}$ has polarization $\xi_3^{2x\cdot h}$. Expanding a squared coset sum, the anchor sum kills all $h\notin R=C\cap C^\perp$. The remaining factor is $|C|$ times a character sum on $R$, since $Q$ restricted to the radical is multiplicative. Its value is either zero or $|R|$. Thus equality to $|C|$ at any coset requires $R=0$, and then holds at every coset.
+
+For $q=4$ one has $A_0\subseteq T_0$, $|C|=|A_0||T_0|$. The sign $s(x)=(-1)^{\wt(x)}$ obeys $s(x+2z)=s(x)(-1)^{(\mathbf1+\operatorname{low}(x))\cdot z}$. Summation over lifts in $2T_0$ cancels every fibre except those low words $a\in A_0$ with $(\mathbf1+\operatorname{low}(v)+a)\perp T_0$. The coset sum is $|T_0|$ times a sum of signs. If $|T_0|>|A_0|$, its square cannot equal $|C|$. Otherwise $A_0=T_0$, and the surviving low words form either the empty set or a translate of $A_0\cap A_0^\perp$. A nontrivial radical has even order, so a sum of its signs is never $\pm1$. A trivial radical makes the pairing map invertible and gives a unique survivor for every $v$. This includes nonfree codes and proves Q1.
+\end{proof}
+The binary case recovers the diagonal criterion in Fan--Luo \cite[Lemma~3]{FanLuo} after passing from the row code to the relation code by weight-enumerator duality. Mullin \cite[Sec.~8.2 and Theorems 8.3.4, 8.4.3, 8.5.3]{Mullin} gives the all-coset criteria, and asks for the binary zero-coset reduction in general. We do not claim the binary diagonal test as new. The proof above unifies the three alphabets and avoids the assumption $\wt(2x)=\wt(x)$ in the proof of Mullin's Corollary 8.5.4, which need not hold over $\Z_4$. Theorem~4.1(c) of the arXiv version of \cite{GodsilZhan} (Theorem~7(c) in the journal numbering) uses parity of $\wt(a)$ for a singly generated quaternary code. As stated this condition fails in both directions. For a primitive generator the correct parity is that of its odd coordinates.
+\begin{center}
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Generator $a$ & $\wt(a)$ & $\wt(2a)$ & Odd coords. & Zero-coset sum & IUM\\
+\midrule
+$(1,1,1,1,2)$ &5&4&4&0&No\\
+$(1,1,1,2)$ &4&3&3&2&Yes\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both generated codes have four words and minimum distance at least three. The zero-coset squares are zero and four respectively; Theorem~\ref{th:q1} establishes the two conclusions without a graph search.
+
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.95\linewidth]{structure.pdf}
+\caption{Actual research objects: (a) antipodal cosets of $H(3,2)$, marked by color; (b) quotient by the repetition code, $K_4$; (c) Cayley graph on $\Z_4^2$ with the three dependent inverse-pair directions $e_1,e_2,e_1+e_2$. Short dashed stubs represent edges crossing the periodic boundary; opposite sides are identified. The three graphs have respectively 12, 6 and 48 edges.}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.95\linewidth]{criterion-flow.pdf}
+\caption{The Q2 computational criterion: construct the relation-code kernel, then use real-root and interval-moment tests for integral spectra; the nonintegral branch retains QWM-06 arithmetic hypotheses. The structural theorems below simplify these tests on specific classes, without claiming a universal closed-form classification.}
+\end{figure}
+
+\section{Double Gram test for nonlinear exponent-four connections}
+Let $G=\Z_4^d\times\Z_2^k$. Let $P$ be representatives of order-four inverse pairs in $S$ and $R_2$ the order-two connections. Write $\operatorname{low}(p)$ for the mod-two quaternary coordinates, and $\operatorname{bin}(r)$ for the binary coordinates. Define over $\F_2$
+\[
+ A_2=\sum_{p\in P}\operatorname{low}(p)\operatorname{low}(p)^\top,\qquad
+ B_2=\sum_{r\in R_2}\operatorname{bin}(r)\operatorname{bin}(r)^\top.
+\]
+\begin{lemma}[Layer derivative]
+For a unit phase $f$ on a finite abelian group with perfect symmetric pairing $b$, suppose $f(x+t)=f(x)\alpha(t)b(Lt,x)$ on a subgroup $T$, where $L:T\to T$ is additive and $|\alpha(t)|=1$. If $T$ separates all $h\notin T$, Fourier flatness is equivalent to injectivity of $L$.
+\end{lemma}
+\begin{proof}
+For $t\in T$, its autocorrelation is $\alpha(t)|G|$ when $Lt=0$, zero otherwise. For $h$ arbitrary, translation of the autocorrelation by $t$ gives $C(h)=b(Lt,h)C(h)$. Injectivity of $L$ implies surjectivity on finite $T$, killing all outside correlations; a nonzero kernel element gives a nonzero correlation. Fourier orthogonality equates vanishing of nontrivial autocorrelations with flatness.
+\end{proof}
+\begin{theorem}[Double Gram classification]\label{th:q2}
+At every positive odd multiple of $\pi/4$, $X(G,S)$ has IUM iff both $A_2$ and $B_2$ are nonsingular, with the empty determinant equal to one.
+\end{theorem}
+\begin{proof}
+Take $T=G[2]$. The order-four pair phase $E(z)=e^{\ii\pi(z+z^{-1})/4}$ at a fourth root satisfies $E(-z)/E(z)=-z^2$; the involution phase $E_2(z)=e^{\ii\pi z/4}$ satisfies $E_2(-z)/E_2(z)=-\ii z$. For $t\in T$, pairing values $b(t,p),b(t,r)$ are signs. Multiplying these identities gives the preceding derivative with
+\[
+ Lt=\sum_{p\in P}\operatorname{bit}(b(t,p))\,2p+
+ \sum_{r\in R_2}\operatorname{bit}(b(t,r))\,r ,
+\]
+where $\operatorname{bit}(1)=0$, $\operatorname{bit}(-1)=1$. For $h\notin T$, $2h\ne0$; some $x$ separates $2h$, so $2x\in T$ separates $h$. In coordinates $(2u,v)$ on $T$ the derivative map is block triangular with diagonal blocks $A_2,B_2$. The lemma proves the test. Odd powers preserve all derivative signs.
+\end{proof}
+For a quaternary Hamming quotient the coordinate images have order four by minimum distance three, and the involutions are their doubles. Decompose the quotient as $\Z_4^a\times\Z_2^b$. The doubles have zero binary coordinates, so $b>0$ forces $B_2$ singular. When $b=0$, the code is free by integer normal form. For a full-rank binary reduction of a quotient matrix $H$, one has $A_2=HH^\top$; nondegeneracy is equivalent to that of $\ker H=C\bmod2$. This connects the nonlinear fixed-clock theorem to the quaternary zero-coset result.
+
+\input{structure-en}
+\section{A locked graph family exhibiting the three outcomes}
+The autocorrelation formulation can give structure, not just a yes/no decision. Consider $G=\Z_4^3$ and identify binary triples with little-endian integers. The fixed order-four inverse pairs are represented by $p+2u$ with offset sets
+\[
+ C_1=\{2,6\},\ C_2=\{1,4\},\ C_3=\{4,5\},\ C_4=\{0,2\},\ 
+ C_5=\varnothing,\ C_6=\{1,2\},\ C_7=\{0,1,2\}.
+\]
+Add any involutions $2r$ for $r\in I\subseteq\{1,\ldots,7\}$. These are ordinary connected simple graphs $X_I$, with 26 fixed order-four connections. Let $m=|I\cap\{1,6\}|$, $h=|I\cap\{3,4\}|$, and $\theta=2t$. All spectral gaps are even integers.
+\begin{figure}[!htbp]
+\centering\includegraphics[width=.95\linewidth]{switch-structure.pdf}
+\caption{The 64 group elements are indexed by low and high binary words. Top: exact neighbors of the origin. Bottom: complete adjacency matrices, ordered by low parity. Teal marks order-four edges and orange the two involutions added with $I=\{1,6\}$. Degrees are 26 and 28; the change is internal to parity blocks.}
+\end{figure}
+Write $x=p+2h$, $y=r+2k$ with $p,r,h,k\in\F_2^3$ represented by binary coordinates. The low word of $y-x$ is $a=p+r$ and its high word is $k+h+p\odot(\mathbf1+r)$, where $\odot$ denotes coordinatewise multiplication in $\F_2$. Within a fixed low-word block the rows are high-word XOR translates; the repeated patterns are exact adjacency entries. Involutions act only when $a=0$. The two graphs in Figure 3 have 832 and 896 undirected edges.
+
+\begin{theorem}[Two-count switch]\label{th:switch}
+For all choices of $I$, the exact IUM and UAM classification is:
+\begin{itemize}
+\item IUM iff $(m,h)\in\{(2,0),(0,2)\}$; all mixing times are positive odd multiples of $\pi/8$.
+\item UAM without IUM iff $m+h$ is odd; exactly two times suffice, $\pi/8$ and $3\pi/8$ with equal weights.
+\item Otherwise even arbitrarily accurate UAM is impossible.
+\end{itemize}
+These cases contain 16, 64 and 48 connection sets, respectively, not isomorphism classes.
+\end{theorem}
+\begin{proof}
+For even displacement $e=(0,2,2)$ the spectral derivative of every involution vanishes. The fixed connection set directly gives the gap histogram $32$ at zero, $15$ each at $\pm4$, and one each at $\pm12$ in units of $\theta$. Hence
+\[
+ C_e/64=(16+15\cos4\theta+\cos12\theta)/32
+       =(q+1)(q^2-q+4)/8,\qquad q=\cos4\theta.
+\]
+Uniformity forces this nonnegative observable to have mean zero, so every successful law is supported on odd eighth clocks; the same holds for IUM.
+
+At $\theta=\pi/4$, write $B_e(l)$ for the partial autocorrelation of the fixed connection set over the eight spectral labels having low word $l$. Substitution of the displayed offsets and reduction modulo $z^4+1$, $z=e^{\ii\pi/4}$, gives the following compressed exact table. Nonzero even displacements have zero total; all non-even displacements have every block zero except $e=\pm(1,0,1),\pm(1,2,3)$. In the first exceptional pair $B_e(l)=8$ on even-weight $l$, zero elsewhere. In the second it is $-8(-1)^{l_2}$ on the same plane, zero elsewhere. The supplementary \texttt{switch\_family.py} verifies the table directly from the integer spectrum. The rational block values survive all odd Galois multipliers.
+
+For the exceptional displacements, involution phases depend only on $l$, with multiplier $e^{-\ii\theta(mA+hB)}$, where $A=(-1)^{l_1}$, $B=(-1)^{l_3}$ on the even-weight plane. There $AB=(-1)^{l_2}$, and the four sign pairs occur once each. Thus the only potentially nonzero nontrivial Fourier coefficients are
+\[
+ C_{\pm(1,0,1)}=32\cos(m\theta)\cos(h\theta),\qquad
+ C_{\pm(1,2,3)}=32\sin(m\theta)\sin(h\theta).
+\]
+At odd eighth clocks these vanish together precisely in the two stated IUM cases. For odd $m+h$ the nonzero coefficient changes sign between the first two clocks. In the remaining cases a coefficient is constant positive. Compactness of the integer-gap orbit and its convex hull identifies approximation and exact feasibility. Finally each cell contains $8\binom2m\binom2h$ choices, giving the counts.
+\end{proof}
+\par\noindent\begin{minipage}{\linewidth}
+\centering\includegraphics[width=.90\linewidth]{switch-classification.pdf}
+\par\smallskip Figure 4. The two-count classification of 128 connection sets and the nonnegative forcing observable. Its zeros are precisely the odd eighth clocks.
+\end{minipage}\par\medskip
+This family illustrates why covering parity classes is not enough; the three outcomes are pointwise uniformity, two-time uniformity and impossibility. The same local forcing observable also survives non-Cartesian coupling.
+
+\begin{theorem}[Arbitrary coupling of switch blocks]\label{th:cross}
+Let $b\ge1$ and $G=(\Z_4^3)^b$. Put the fixed order-four pairs from Theorem~\ref{th:switch} in each coordinate block, and add an arbitrary ordinary set $J\subset G[2]\setminus\{0\}$ of involutions, including cross-block ones. Then every successful uniform time or law is supported on the odd multiples of $\tau=\pi/8$. The full IUM criterion is vanishing of all nontrivial $C_\tau(e)$, and the exact UAM criterion is that $C_\tau(e)=0$ whenever $e\ne0$ and $b(e,\Delta)=1$, where the pairing and displacement are as in Theorem~\ref{th:twoClock}.
+\end{theorem}
+\begin{proof}
+Use the even shift $e=(0,2,2)$ in any one block and zero elsewhere. Its character is trivial on every order-two connection, so the involutions do not contribute to the spectral derivative, even across blocks. The derivative contributions from all other blocks vanish as well. The normalized autocorrelation of the selected shift therefore equals the nonnegative polynomial in Theorem~\ref{th:switch}; its zeros are exactly the odd eighth clocks. Theorem~\ref{th:twoClock} supplies both equivalences.
+\end{proof}
+
+\begin{theorem}[Interacting random-only family]\label{th:crossExplicit}
+For every $b\ge2$, take the $b$-fold Cartesian product of the switch graph with $I=\{1,6\}$ and add the single involution $c=((2,0,0),\ldots,(2,0,0))$. The resulting ordinary Cayley graph on $64^b$ vertices has UAM using the two equally weighted times $\tau,3\tau$, but has no IUM at any real time. Two observation times are minimal, and no atomless uniform observation law exists.
+\end{theorem}
+\begin{proof}
+For the original product, the normalized uniformity at odd eighth clocks is inherited from every factor. Its propagator at $\pi/2$ is scalar; adding $c$ changes the displacement of Theorem~\ref{th:twoClock} to $c$. When the character of a displacement $e$ on $c$ is one, the added term cancels from its phase derivative. All retained nontrivial correlations are therefore zero, and the two-clock average succeeds.
+
+For the instantaneous obstruction at a locked time $t$, write $u=(2,0,0)$ and $v=(1,0,1)$ in a single block. Let
+\[
+ W_t(e)=\sum_a b(a,u) f_t(a+e)\overline{f_t(a)}
+\]
+be its weighted autocorrelation for the seed with $I=\{1,6\}$. Here $f_t$ is the one-block spectral phase. The exact reduced histograms on the fixed 64 spectral labels give $W_t(u)=-32$ and $W_t(v)=-32e^{4\ii t}$ at all odd eighth clocks. For the product displacement with $v$ in one block and $u$ in all others, the character on $c$ is $-1$. Expansion of the new phase derivative into its cosine and sine terms gives the full correlation $-\ii\sin(2t)W_t(v)W_t(u)^{b-1}$, which is nonzero. Theorem~\ref{th:cross} excludes every other time. Thus one atom never suffices; the two-clock law achieves the minimum. The countable forced clock set excludes atomless laws.
+\end{proof}
+The arbitrary-coupling criterion and this interacting example are verified on actual graph spectra. The more specialized closed modular formula for two interacting blocks and further high-density padding constructions are analytic companion results; they are not needed for the two theorems.
+
+\section{Verification status and open scope}
+The source archive separates the mathematical claims, graph endpoints, kernel replay logs and independent computations. The following status applies to the research theorems as stated, rather than merely to an abstract spectrum.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{.42\linewidth}p{.52\linewidth}@{}}
+\toprule
+Result & Verification boundary\\
+\midrule
+Natural-clock zero-coset and double Gram tests; two-count switch (Secs.~2--3 and 7) & Earlier verified physical graph endpoints are reused.\\
+Thin quotients; arbitrary independent directions and sharp fastest clock (Secs.~4--5) & Full IUM and Borel-law endpoints, including the approximation equivalences for independent pure directions and thin quotients; the sharp clock and attaining ordinary graphs are certified.\\
+Dependent Walsh permutation and even multiplicity on $\Z_4^3$ (Sec.~5) & Prescribed-clock graph tests, full real-time and Borel classification in dimension three, and the all-direction full-fibre construction certified.\\
+Two-clock translation, rank-one interference and coupled switch blocks (Secs.~6--7) & Actual graph-sector criteria, phase quantization, modular IUM and Borel equivalences, arbitrary cross-block clock reduction and the explicit random-only family certified.\\
+Moment inverse design (App.~\ref{app:moment}) & Unconditional ordinary subset existence and actual graph inverse-design equivalence certified. The stronger cardinality formula remains analytic.\\
+\bottomrule
+\end{tabular}
+\end{center}
+The more specialized two-block closed modular expression, sparse and dense padding extensions, and exact moment enumeration are additional analytic results. They are not promoted as machine-checked endpoints. Separate exact regression scripts check the fixed small graphs and their spectral identities; no large-family enumeration is used as a substitute for proof. The verification manifest records theorem names and hashes. All 148 modules (98 new, 46 reused, four adapters) passed staged clean compilation and official LeanChecker replay. Hash-identical dependency-closed modules carried between stages; pinned Lean and Mathlib caches were reused, not independently replayed in full. A machine check certifies the formal statements and is not independent human peer review.
+
+General finite spectral decidability is credited to \cite{QWM06}; the relation-code joint Laurent contraction is a reusable computational realization, not a second claim of general decidability. The remaining structural obstacle includes dense dependent parity directions without independent or low-density cuts, without an empty-row locking witness, or with higher-rank interfering supports at unrestricted times. This paper does not claim a universal structural answer to Q2 or resolution of general Q4.
+
+\appendix
+\input{moment-en}
+\section*{AI-use statement}
+An independent human researcher and OpenAI ChatGPT collaborated on this research. Models recorded in earlier research include GPT-6.3 Astra. Subsequent ChatGPT-assisted formalization also used independent agent review. The human researcher selected the research direction, objectives and publication requirements. ChatGPT assisted in mathematical exploration, proof development, formalization, exact computation, literature comparison and manuscript preparation. The verification record distinguishes mechanically checked results, analytic deductions and dependency-validation limits.
+{\small\setlength{\baselineskip}{10pt}\input{references}}
+\end{document}

@@ -1,0 +1,75 @@
+graph/StructuralSwitchProductCore.lean:14:0: warning: automatically included section variable(s) unused in theorem `SwitchProduct.pairB_add`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/StructuralSwitchProductCore.lean:16:0: warning: automatically included section variable(s) unused in theorem `SwitchProduct.pairB_symm`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/StructuralSwitchProductCore.lean:19:0: warning: automatically included section variable(s) unused in theorem `SwitchProduct.pairB_unit`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/StructuralSwitchProductCore.lean:28:19: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/StructuralSwitchProductCore.lean:37:0: warning: automatically included section variable(s) unused in theorem `SwitchProduct.embed_inj`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/StructuralSwitchProductCore.lean:40:0: warning: automatically included section variable(s) unused in theorem `SwitchProduct.embed_apply`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/StructuralSwitchProductCore.lean:43:16: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [embed, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/StructuralSwitchProductCore.lean:72:30: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/StructuralSwitchProductCore.lean:72:41: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/StructuralSwitchProductCore.lean:80:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'SwitchProduct.pairB_sum' depends on axioms: [propext, choice, Quot.sound]
+'SwitchProduct.product_nonzero' depends on axioms: [propext, choice, Quot.sound]
+'SwitchProduct.product_symm' depends on axioms: [propext, choice, Quot.sound]
+'SwitchProduct.product_lam' depends on axioms: [propext, choice, Quot.sound]
+'SwitchProduct.product_corr' depends on axioms: [propext, choice, Quot.sound]
+'SwitchProduct.corr_zero_displacement' depends on axioms: [propext, choice, Quot.sound]
+graph/StructuralSwitchProductCore.lean:131:0: warning: automatically included section variable(s) unused in theorem `SwitchProduct.embed_ne`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/StructuralSwitchProductCore.lean:140:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'SwitchProduct.norm_product' depends on axioms: [propext, choice, Quot.sound]
+'SwitchProduct.embed_ne' depends on axioms: [propext, choice, Quot.sound]
+'SwitchProduct.prod_single' depends on axioms: [propext, choice, Quot.sound]

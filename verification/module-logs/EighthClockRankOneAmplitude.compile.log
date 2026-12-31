@@ -1,0 +1,15 @@
+graph/EighthClockRankOneAmplitude.lean:111:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/EighthClockRankOneAmplitude.lean:124:60: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EighthClock.rankOne_image' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.rankOne_polar_self' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.rankOne_high_value' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.rankOne_actual_amplitude' depends on axioms: [propext, choice, Quot.sound]

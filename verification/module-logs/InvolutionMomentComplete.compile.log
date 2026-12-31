@@ -1,0 +1,15 @@
+graph/InvolutionMomentComplete.lean:61:47: warning: Unused tactic linter: `rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/InvolutionMomentComplete.lean:61:68: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/InvolutionMomentComplete.lean:61:68: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'NaturalClock.Moment.synth_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.highRank_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.lowGram_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.allMoments_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.allMoments_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.inverse_design_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]

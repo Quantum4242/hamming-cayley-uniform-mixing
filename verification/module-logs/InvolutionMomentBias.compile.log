@@ -1,0 +1,13 @@
+graph/InvolutionMomentBias.lean:36:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/InvolutionMomentBias.lean:85:12: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.Moment.surjective_of_bias_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.quadratic_bias_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+graph/IndependentWalshLock.lean:36:36: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/IndependentWalshLock.lean:36:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+graph/IndependentWalshLock.lean:51:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/IndependentWalshLock.lean:51:18: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'NaturalClock.IndependentWalsh.spectrum_flip' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.spectrum_flip_corr' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.paired_cost' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.lockCost_nonneg' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.lockCost_zero' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.physicalCorr_basis' depends on axioms: [propext, choice, Quot.sound]

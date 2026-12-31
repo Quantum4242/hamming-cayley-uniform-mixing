@@ -1,0 +1,6 @@
+'NaturalClock.IndependentWalsh.addEquiv_approx_instant' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.addEquiv_approx_random' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.addEquiv_ordinaryLaw' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.arbitrary_basis_borel_lock' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.arbitrary_basis_fastest_bound' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.arbitrary_basis_four_modes' depends on axioms: [propext, choice, Quot.sound]

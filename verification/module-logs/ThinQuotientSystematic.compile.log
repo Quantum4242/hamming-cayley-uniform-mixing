@@ -1,0 +1,45 @@
+graph/ThinQuotientSystematic.lean:42:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.right_sub`:
+  [Fintype Y]
+  [DecidableEq X]
+  [DecidableEq Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [DecidableEq X] [DecidableEq Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientSystematic.lean:47:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.left_sub`:
+  [Fintype X]
+  [DecidableEq X]
+  [DecidableEq Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [DecidableEq X] [DecidableEq Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientSystematic.lean:76:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.dot_dual`:
+  [DecidableEq X]
+  [DecidableEq Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientSystematic.lean:101:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.right_unit_value`:
+  [Fintype Y]
+  [DecidableEq Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [DecidableEq Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientSystematic.lean:104:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.left_unit_value`:
+  [Fintype X]
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ThinQuotient.right_injective' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.right_same_card' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.right_surjective' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.dot_dual' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.left_injective' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.left_surjective' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.systematic_orthogonal_columns' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.systematic_orthogonality' depends on axioms: [propext, choice, Quot.sound]

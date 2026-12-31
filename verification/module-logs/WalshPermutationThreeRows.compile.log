@@ -1,0 +1,23 @@
+graph/WalshPermutationThreeRows.lean:38:30: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+graph/WalshPermutationThreeRows.lean:65:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/WalshPermutationThreeRows.lean:25:4: warning: Unused tactic linter: `change _ = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/WalshPermutationThreeRows.lean:52:26: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/WalshPermutationThreeRows.lean:53:26: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NaturalClock.walsh_three_zero_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_two_empty_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_empty_and_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_all_singleton_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

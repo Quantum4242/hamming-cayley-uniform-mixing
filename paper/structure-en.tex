@@ -1,0 +1,157 @@
+\section{All-time rigidity from a low-density quotient}
+Write each order-four pair representative as $s_j$, its image in $V=\F_2^d$ as $p_j$, and let $m$ count the pairs with multiplicity. We retain $A_2,B_2$ from Theorem~\ref{th:q2}.
+\begin{theorem}[Thin quotient]\label{th:thin}
+Suppose $d\ge1$ and there is a surjective binary linear map $\rho:V\to\F_2^r$, $r>0$, for which at most $2r$ of the columns $\rho p_j$ are nonzero. Then the full positive IUM set is the odd multiples of $\pi/4$ if $A_2,B_2$ are both nonsingular, and empty otherwise. In the positive case the exact uniform random-time laws are precisely those supported almost surely on those clocks. In the negative case no such law exists. Arbitrary approximation does not add cases.
+\end{theorem}
+This includes $m\le2d$ by the identity quotient, and proper quotients even when the connection set inside the kernel is large. A second sufficient condition for the same conclusion is a nonzero binary functional whose selected columns are independent.
+
+\begin{proof}
+If the $p_j$ do not span, the walk cannot reach every parity class. Otherwise take a nonzero functional $h$ and $T=\{j:h\cdot p_j=1\}$ with $w=|T|$. By character orthogonality, the expected output sign $(-1)^{h\cdot\operatorname{low}(g)}$ is
+\[
+ R_h=\frac1{|G|}\sum_\chi\prod_{j\in T}e^{-2\ii t(\chi(s_j)+\chi(s_j)^{-1})}.
+\]
+For $c=\cos2t$, $s=\sin2t$ and $z^4=1$, each local factor is $c^2-\ii cs(z+z^{-1})-s^2z^2$. Define the actual lifted relation code $K_T=\{u\in\Z_4^T:\sum u_js_j=0\}$ and its Lee weight $L(u)$ with local weights $(0,1,2,1)$. The selected sign makes $L$ even, and orthogonality gives
+\begin{equation}\label{eq:cut}
+ R_h(t)=\sum_{u\in K_T}(-1)^{L(u)/2}c^{2w-L(u)}s^{L(u)} .
+\end{equation}
+An independent cut has $K_T=0$: reduce an arbitrary relation modulo two, then divide the even coefficients by two and use independence again. Thus $R_h=c^{2w}$, forcing the quarter clocks for every successful probability law.
+
+If the selected columns form a binary circuit, $w$ is even. The even relations are $0,2\mathbf1$, and there are either no odd relations or two, both with all coordinates odd. With $\epsilon=0,1$ recording existence,
+\[
+ R_h=c^{2w}+s^{2w}+2\epsilon(-1)^{w/2}(cs)^w .
+\]
+If $4\mid w$ or $\epsilon=0$, this is bounded below by $2^{1-w}>0$. In particular a two-column circuit has $\epsilon=0$ because distinct order-four inverse pairs cannot coincide up to sign. The other circuit case is $(c^w-s^w)^2$, which forces odd eighth clocks; it is useful outside the thin-quotient hypothesis.
+
+Apply this to the projected nonzero columns of $\rho$, of number $m_\rho\le2r$. If there is no independent cut downstairs, the complement of each column basis spans, since otherwise a functional vanishing on that complement would select a nonempty subset of the basis. Consequently $m_\rho=2r$ and the complement of every basis is a basis. In systematic coordinates $[I\mid D]$, the complementary exchange of columns gives $D_{ij}=(D^{-1})_{ji}$: both are the respective basis-exchange indicators. Hence $DD^\top=I$, and the row code is self-dual. Its systematic rows are support-minimal (each has its own left pivot), hence circuits. If a row has size two or a multiple of four, use that row. Otherwise each has size $2\bmod4$ and at least six, so two right supports intersect. Their intersection has even size by orthogonality. Their sum has weight divisible by four and is support-minimal: only those two left pivots can occur in a smaller nonzero codeword and neither original row is contained in the sum. The desired circuit lifts to a circuit or an independent set upstairs, as any nonzero relation upstairs projects to the full circuit. This proves either a positive obstruction or the quarter-clock lock.
+
+At the locked clock a singular double Gram test provides a nonzero two-torsion kernel element whose phase derivative is constant $\alpha=\pm1$ (apply the shift twice). It remains the same at every odd clock, so a positive mixture cannot cancel it. If both Gram blocks are nonsingular every locked clock works. Integral spectra give a compact probability orbit and compact convex hull, proving the approximation statements.
+\end{proof}
+For instance $d+1$ distinct spanning parity columns with one pair apiece have a unique circuit. Their row code is the orthogonal complement of the circuit indicator; its Gram form is nondegenerate just when the circuit length is odd. This is an all-time example with genuine dependencies, not a test at a chosen time.
+
+\section{Faster clocks and the low--high Walsh decomposition}
+We now turn to the pure group $\Z_4^d$ (the mixed-group independent-direction extension below is explicit). Choose for each $p\in V\setminus\{0\}$ an offset set $C_p\subset V/\langle p\rangle$ for the inverse pairs $\pm(p+2u)$. For $a\cdot p=0$ define
+\[
+ W_p(a)=\sum_{u\in C_p}(-1)^{a\cdot u},\quad
+ B_p(a)=(-1)^{(a\cdot_{\Z}p)/2}W_p(a).
+\]
+Bit lifts are used for the integer dot product. With character label $a+2h$ and involution contribution $D(a)$, direct evaluation gives
+\[
+ \lambda(a,h)=D(a)+2\sum_{p\perp a} B_p(a)(-1)^{h\cdot p},\qquad
+ H_a(v)=2^{-d}\sum_h e^{\ii t\lambda(a,h)}(-1)^{h\cdot v}.
+\]
+Sums over $p$ omit zero. The amplitude at $v+2y$ is $2^{-d}\sum_a \ii^{a\cdot_{\Z}v}(-1)^{a\cdot y}H_a(v)$. In particular
+\begin{equation}\label{eq:parity}
+ 2^d\Pr_t(v)=\sum_a |H_a(v)|^2.
+\end{equation}
+An empty low row (all active $B_p(a)$ vanish) contributes one at $v=0$ at every time. Two empty rows exclude even random mixing. Exactly one empty row forces every other $H_a(0)$ to vanish almost surely, and a singleton active term of magnitude $b$ in another row then forces $\cos(2tb)=0$.
+
+\begin{theorem}[Independent-direction class]\label{th:basis}
+Suppose the distinct nonzero parity directions form a basis. On $\Z_4^d\times\Z_2^k$ with $d\ge1$, lift the basis to the coordinate directions and write offsets as $C_i\subset\F_2^{d-1+k}$. Let $W_i(a,b)$ denote their ordinary binary Walsh coefficients; $a_i$ is omitted. Uniformity of either type requires that all these coefficients are nonzero with identical 2-adic valuation $r$. Then every successful time or law lies on the odd multiples of $\pi/(4\cdot2^r)$. For $k=0$ this condition is also sufficient for both types, with no restriction on law on those clocks. For $k>0$ the residual condition is flatness (or convex averaging to flatness on the locked clocks) of the binary transforms specified in the proof.
+\end{theorem}
+\begin{proof}
+To justify the coordinate change, lift a binary invertible map columnwise to a quaternary additive map $L$. Then $\operatorname{low}(Lx)=E\operatorname{low}(x)$ and $L(2x)=2E\operatorname{low}(x)$. If $Lx=0$, reduction modulo two gives $x=2y$ and a second reduction forces $x=0$. Finiteness makes $L$ bijective. Relabelling conjugates the adjacency and its matrix exponential. For each $i$, the normalized autocorrelation at $2e_i$ is the average of $\cos^2(2tW_i(a,b))$ over the $2^{d+k-1}$ arguments: half of character labels have zero difference, and the rest have difference $\pm4W_i$. Each average must vanish almost surely. Thus $(4t/\pi)W_i$ are odd integers. By B\'ezout their gcd $g$ obeys $(4t/\pi)g\in2\Z+1$ and all $W_i/g$ are odd. Walsh inversion at an occupied offset shows $g$ divides a power of two; hence the compatible coefficients have the stated valuation and clock. At such a clock, each active local phase at high bit $h_i$ is its phase at zero times $(-1)^{h_i}$. For output low parity $v$, the only surviving low label is $a=\mathbf1-v$. In the mixed case the remaining amplitude, apart from the fixed scale and a phase, is the binary Fourier transform over $b$ of
+\[
+ f_a(b)=\exp\big(\ii t[D(a,b)+2\sum_{i:a_i=0}W_i(a,b)]\big).
+\]
+Exactly the ordinary flat binary transform (squared unnormalized magnitude $2^k$) is required for all residual outputs. For random laws average these resulting physical probabilities on the locked set, with one common law for all rows. When $k=0$ the residual domain is a point, giving full sufficiency. Compactness again equates the two approximate existence questions with their exact analogues.
+\end{proof}
+\begin{theorem}[Sharp independent-direction clock]\label{th:fastest}
+For $d\ge1$ in the pure independent-direction class, the earliest attainable positive mixing time over all such graphs is
+\[
+ t_{\min}=\frac{\pi}{4\cdot 2^{\max(0,\lfloor(d-3)/2\rfloor)}}.
+\]
+More generally, the common valuation $r>0$ in Theorem~\ref{th:basis} requires $d+k\ge2r+3$.
+\end{theorem}
+\begin{proof}
+Put $N=2^{d+k}$ and let $c=|C_i|$ for an occupied axis. Run the offset Walsh sum over all $N$ low labels, erasing the $i$th bit; thus each quotient character occurs twice. Write $g=2^r$. Exact Parseval gives $\sum W^2=Nc$; each coefficient has magnitude at least $g$, hence $c\ge g^2$. The two labels corresponding to the constant quotient character contribute $2c^2$. Therefore
+\[
+ (N-2)g^2\le Nc-2c^2\le N^2/8.
+\]
+If $r\ge1$ and $d+k\le 2r+2$, then $4\le g^2\le c\le N\le4g^2$. Combining the inequalities gives $(N-4)g^2\le0$, hence $N=4$, contradicting the same Parseval bound. This proves the dimension restriction.
+
+For sharpness in the pure group, for $r\ge1$ choose the support of $q(u,v)=u\cdot v$ on two binary vectors of length $r+1$, embedded by zero extension into $d-1$ offset coordinates. The two-variable Gauss factors give indicator Walsh values $\pm 2^r$ off zero and $2^r(2^{r+1}-1)$ at zero. Embedding repeats these coefficients, so every nonempty coordinate class can attain the required common valuation. The $r=0$ case uses a single inverse pair along each coordinate. Theorem~\ref{th:basis} then supplies the stated positive time; the clock lock and dimension restriction exclude any earlier one.
+\end{proof}
+The single-largest-factor saturation argument of Cao--Luo \cite[Theorem 1.6 and Lemma 4.1]{Cao} is prior; the simultaneous valuation, residual sector and sharp independent-direction bound are the stated extensions.
+
+\begin{theorem}[Dependent-direction permutation criterion]\label{th:perm}
+If $2^r$ divides every active $W_p(a)$ in the pure group, at any odd multiple of $\pi/(4\cdot2^r)$ IUM is equivalent to the explicit map
+\[
+ F_r(a)=\sum_{p\perp a}p\big(W_p(a)/2^r\bmod2\big)
+\]
+being a permutation of $V$. A nonpermutation excludes random-time uniformity supported on these clocks. For $r=1$ the divisibility hypothesis is exactly that every $|C_p|$ is even. With $e_p=|C_p|/2\bmod2$ and $w_p$ the sum of chosen binary offset representatives,
+\[
+ F_1(a)=\sum_{p\ne0}p(1+a\cdot p)(e_p+a\cdot w_p).
+\]
+\end{theorem}
+\begin{proof}
+At these clocks varying $h$ changes the phase in row $a$ by the binary character $(-1)^{h\cdot F_r(a)}$; hence $H_a(v)=e^{\ii t\lambda(a,0)}\mathbf1_{v=F_r(a)}$. A permutation leaves one summand in every amplitude; otherwise a whole parity class is absent at all odd multipliers. For the quadratic expression, $W_p=|C_p|-2\sum_{u\in C_p}[a\cdot u]$, which yields the formula on $p^\perp$ with sign immaterial mod two.
+\end{proof}
+This is a prescribed-clock test. Its quadratic case admits a direct binary linear-system collision check at each nonzero displacement $x$: reject if $F_1(x)+F_1(0)$ lies in the image of the linear polar map $a\mapsto F_1(a+x)+F_1(a)+F_1(x)+F_1(0)$.
+
+\begin{theorem}[All even-multiplicity graphs on $\Z_4^3$]
+For arbitrary involutions and all $|C_p|$ even, the full real-time IUM and random-law classification is exactly the permutation test at odd multiples of $\pi/8$. A successful random law must be supported there.
+\end{theorem}
+\begin{proof}
+A size-two class in the four-element quotient has exactly one nonzero active Walsh incidence off $a=0$, of magnitude two. A size-zero or size-four class has none. There are at most seven incidences in the seven nonzero low rows. If at least two rows are empty we have an obstruction. If just one is empty some other row is singleton. If no row is empty, all seven classes have two offsets and each nonzero row has one incidence. In the zero row the sum of the seven characters has values 7 and $-1$; using \eqref{eq:parity} gives
+\[
+ 8\Pr_t(0)-1=7\cos^2(4t)[1-\sin^2(4t)\cos^2(8t)].
+\]
+(The zero-row term is $|(e^{28\ii t}+7e^{-4\ii t})/8|^2$.) The bracket is positive wherever $\cos(4t)\ne0$. Thus this nonnegative observable locks all successful laws to the odd eighth clocks. The permutation criterion is now both necessary and sufficient.
+\end{proof}
+
+\paragraph{All-direction infinite construction.}
+In a three-bit block write $j=e_1+e_2+e_3$. Use the following six pairs $(a,p)$, with $C_p=\{0,u\}$ for a vector $u$ such that $p,u$ span $a^\perp$:
+\[
+ (e_1,e_2),(e_2,e_3),(e_3,e_1),
+ (e_1+e_2,e_1+e_2),(e_1+e_3,e_1+e_3),(e_2+e_3,e_2+e_3).
+\]
+Leave direction $j$ empty. The six indicated rows map to $p$, while $j$ maps to zero and zero to $j$. Thus the row $j$ is empty and the first unit row has a singleton active term of magnitude two.
+
+\begin{theorem}[All nonzero directions]\label{th:allDirections}
+For every $b\ge1$ there is an ordinary Cayley graph on $\Z_4^{3b}$ having every nonzero binary parity direction, for which the full mixing-time set is the odd multiples of $\pi/8$. Its exact uniform random laws are precisely those supported almost surely on that set.
+\end{theorem}
+\begin{proof}
+Place the six seed classes in each disjoint three-bit block, take their Cartesian product, then insert the entire fibre $\{x:\operatorname{low}(x)=p\}$ for every missing nonzero direction. Use no involutions. For each full fibre the eigenvalue contribution is zero when $a\ne0$, and $2^d(-1)^{h\cdot p}$ when $a=0$. At odd eighth clocks this factor is independent of $h$ for $d=3$ and equals one for $d\ge6$. The seed-product Walsh permutation therefore survives the completion, proving sufficiency.
+
+The all-ones low row of the seed product remains empty, and the row whose first block is $e_1$ and whose other blocks are all ones retains one active term of magnitude two. Both rows are nonzero, so neither is affected by any added full fibre. The nonnegative parity marginal in \eqref{eq:parity} then forces every successful time or law to the odd eighth clocks. This proves the claimed all-time and law classification without a search through connection sets.
+\end{proof}
+A sparser analytic variant fills each missing direction with four offsets in a two-dimensional subspace containing the first global $e_1$ image. Its active Walsh values are zero or four, leaving the same two rows and permutation unchanged; the fully certified construction above uses entire fibres.
+
+\section{Interference at the eighth clock}
+The divisibility hypothesis is not necessary. For odd eighth clocks, use the relative phase of the high row,
+\[
+ q_a(h)=\ii^{-\sum_{p\perp a} B_p(a)[p\cdot h]},\qquad
+ M_a=\sum_{p\perp a}(|C_p|\bmod2)pp^\top .
+\]
+Its polar character is $(-1)^{h^\top M_a k}$. The support of its normalized Walsh transform is an affine space specified by the restriction to $\ker M_a$; squared magnitude is $2^{-\operatorname{rank}M_a}$ there, zero elsewhere. This follows from the shift by radical elements and the character sum obtained by squaring the Fourier sum. Standard quadratic Gauss/Walsh theory and generalized plateaued functions \cite{WangFu} are the background; the row-specific form comes from the connection set. The remaining outer interference, not merely covered parity mass, determines uniformity.
+
+\begin{theorem}[Two-clock reduction]\label{th:twoClock}
+Let $G$ be any finite abelian group of exponent at most four of the form $\Z_4^d\times\Z_2^k$, and let $S$ be ordinary, inverse closed and zero free. Write $P$ for the order-four inverse-pair representatives, $R_2$ for the order-two connections, and
+\[
+ \Delta=\sum_{p\in P}2p+\sum_{r\in R_2}r\in G[2],\qquad \tau=\pi/8.
+\]
+An exact uniform random law supported on odd eighth clocks exists if and only if the equal mixture of $\tau$ and $3\tau$ is uniform. Equivalently, the unnormalized autocorrelation of the spectral phase at $\tau$ satisfies
+\[
+ C_\tau(e)=0\quad(e\ne0,\ b(e,\Delta)=1) .
+\]
+Here $b$ is the standard perfect symmetric character pairing of $G$. Instantaneous mixing at any odd eighth clock is equivalent to vanishing of all the nontrivial autocorrelations at $\tau$.
+\end{theorem}
+\begin{proof}
+In the Fourier basis, each order-four pair contributes $\chi(p)+\chi(p)^{-1}\in\{-2,0,2\}$. Its phase at $\pi/2$ equals $-\chi(2p)$; each involution has phase $\ii\chi(r)$. All contributions multiply, so $U(\pi/2)$ is translation by $\Delta$ up to a common phase. Also $U(\pi)$ is a scalar matrix, and time reversal preserves the probabilities because the adjacency is real symmetric. Consequently every odd clock has one of two row profiles $p_\tau$ and $p_{3\tau}=p_\tau(\cdot+\Delta)$. A successful real-weight mixture can be translated by $\Delta$, and then averaged with itself to give the equal mixture. In the character representation this cancels the autocorrelations for $b(e,\Delta)=-1$ and leaves the other ones unchanged. Character orthogonality gives the stated criterion. Translation preserves IUM. This argument does not apply any field automorphism to arbitrary real sampling masses.
+\end{proof}
+In the pure group, $\Delta=2r_*$ with $r_*=\sum_p |C_p|p+\sum_{r\in I}r$ for the binary involution labels $I$.
+
+\begin{theorem}[Rank-one interference]\label{th:interf}
+Suppose every $M_a$ has rank at most one. At the odd eighth clocks, parity coverage with weights one on singleton rows and $1/2$ on affine-line rows is necessary. When the total weight is one at each parity, any doubly covered parity $v$ has a ratio of its two actual phased row coefficients at $\tau$ of the form $\zeta_8^{j_v}$. IUM holds iff $j_v=2\pmod4$ for every such parity. For a doubly covered parity with low labels $a,b$, the two-clock random criterion keeps its real cross term precisely when $(a+b)\cdot r_*=0$; in that case the real term must vanish. Equivalently, uniform random observation on the odd eighth clocks holds iff $j_v\ne0\pmod4$ for every doubly covered parity. In the latter but not former case exactly two clocks suffice.
+\end{theorem}
+\begin{proof}
+For rank zero there is one coefficient of modulus one. For rank one, after choosing a vector outside the radical the normalized sum on it is $(1\pm\ii)/2$; the support consists of two Fourier coefficients of modulus $1/\sqrt2$. The outer coefficients at a doubly covered $v$ therefore give normalized probability $1+(-1)^{(a+b)\cdot y}\Re\zeta_8^{j_v}$. Other parities are already uniform pointwise. At odd clocks the rational deviations $\pm1$ persist and the deviations $\pm1/\sqrt2$ reverse sign between the two types (the integral adjacency eigenvalues have rational spectral projectors, so the probability entries have the two real cyclotomic conjugates). The latter sign change can also be read from the translation above. This proves both conditions; no single clock is possible in the strict random case, and the equal mixture works.
+\end{proof}
+\paragraph{Inverse design without subset search.}
+For a fixed order-four part, let $j_v^0$ be the phase exponent before adding involutions, oriented as row $b$ over row $a$. The exponent is changed by $-\sum_{r\in I}([b\cdot r]-[a\cdot r])$. Set $L_i=\sum_{r\in I}r_i\bmod4$ and $B_{ij}=\sum_{r\in I}r_i r_j\bmod2$ for $i<j$. The XOR expansion modulo four gives
+\[
+ j_v=j_v^0-\sum_i(b_i-a_i)L_i+
+ 2\sum_{i<j}(b_i b_j-a_i a_j)B_{ij}\pmod4.
+\]
+Thus all prescribed eighth-clock IUM conditions form a linear system over $\Z_4$ in these low-order moments, rather than inclusion variables for all involutions. We record the exact realization theorem in Appendix~\ref{app:moment}: every moment syndrome is realized by an ordinary zero-free subset for $d\ge5$. In those dimensions the linear system decides whether a suitable involution set exists, once the rank-one cover holds. UAM instead requires nonzero residues; it is not claimed to be the same linear system.
+

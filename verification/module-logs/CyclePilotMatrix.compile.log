@@ -1,0 +1,5 @@
+'CyclePilotMatrix.evolution_diagonalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePilotMatrix.evolution_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePilotMatrix.spectrum4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePilotMatrix.uniform4_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclePilotMatrix.cycle4_finiteLaw' depends on axioms: [propext, Classical.choice, Quot.sound]

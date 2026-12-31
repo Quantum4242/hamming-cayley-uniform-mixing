@@ -1,0 +1,3 @@
+'NaturalClock.Moment.move_two_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.zero_gram_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.rankOne_five' depends on axioms: [propext, Classical.choice, Quot.sound]

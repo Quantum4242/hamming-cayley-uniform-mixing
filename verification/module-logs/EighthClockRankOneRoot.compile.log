@@ -1,0 +1,14 @@
+graph/EighthClockRankOneRoot.lean:50:62: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/EighthClockRankOneRoot.lean:50:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+graph/EighthClockRankOneRoot.lean:68:74: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/EighthClockRankOneRoot.lean:68:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'EighthClock.low_lam_int' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.rankOne_pair_quantized' depends on axioms: [propext, choice, Quot.sound]

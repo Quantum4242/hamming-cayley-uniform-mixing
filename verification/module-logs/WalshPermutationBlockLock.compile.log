@@ -1,0 +1,14 @@
+graph/WalshPermutationBlockLock.lean:21:21: warning: This simp argument is unused:
+  seedEmpty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [seedRowConst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.seed_empty_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.seed_single_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.block_empty_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.block_single_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseBlock_hasWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.completedBlock_all_time_ium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.completedBlock_all_borel' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+graph/IndependentWalshDyadic.lean:51:13: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd, map_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/IndependentWalshDyadic.lean:51:22: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst, map_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/IndependentWalshDyadic.lean:191:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'NaturalClock.IndependentWalsh.offset_pairing' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.offset_sign' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.offset_orthogonality' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.same_offset_pair' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.offset_injective_on' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.axis_gcd_dvd_two_power' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.axis_gcd_dyadic' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.axis_dyadic_clock' depends on axioms: [propext, choice, Quot.sound]

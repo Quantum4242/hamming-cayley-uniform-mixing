@@ -1,0 +1,5 @@
+'NaturalClock.IndependentWalsh.scaled_gcd_integral' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.oddScaled_gcd_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.simultaneous_clock_gcd' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.gcd_dyadic' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.clock_dyadic_iff' depends on axioms: [propext, choice, Quot.sound]

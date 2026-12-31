@@ -1,0 +1,13 @@
+graph/Q1Field.lean:66:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.radical_card_iff`:
+  [Fintype W]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'NaturalClock.binaryPolar_one' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ternaryPolar_one' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.radical_card_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.quadratic_quotient_classification' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.binary_Q1' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ternary_Q1' depends on axioms: [propext, choice, Quot.sound]

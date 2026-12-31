@@ -1,0 +1,3 @@
+'BentFourier.vector_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BentFourier.Fourier_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BentFourier.Fourier_flat' depends on axioms: [propext, Classical.choice, Quot.sound]

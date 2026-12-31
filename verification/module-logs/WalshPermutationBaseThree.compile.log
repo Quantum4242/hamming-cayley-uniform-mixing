@@ -1,0 +1,8 @@
+'NaturalClock.walsh_full_class_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseEven_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseEven_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseEvenCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseEven_multiplicity_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseEven_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseEven_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseEven_clock_all' depends on axioms: [propext, Classical.choice, Quot.sound]

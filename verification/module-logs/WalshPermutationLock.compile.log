@@ -1,0 +1,6 @@
+graph/WalshPermutationLock.lean:43:4: warning: Unused tactic linter: `norm_num` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NaturalClock.evenRowCost_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.evenRowCost_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.evenRowCost_trig' depends on axioms: [propext, Classical.choice, Quot.sound]

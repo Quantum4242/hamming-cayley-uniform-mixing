@@ -1,0 +1,4 @@
+'NaturalClock.Moment.bias_vanish_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.bias_high_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.annSet_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.highCorrection_surj' depends on axioms: [propext, Classical.choice, Quot.sound]

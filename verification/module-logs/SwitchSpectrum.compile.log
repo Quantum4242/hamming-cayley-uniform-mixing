@@ -1,0 +1,4 @@
+'SwitchIntegerData.b_sum' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.conn_symm' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.lam_exact' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.phase_corr_exact' depends on axioms: [propext, choice, Quot.sound]

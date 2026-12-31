@@ -1,0 +1,44 @@
+graph/CosetQuadratic.lean:19:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.restrictZero`:
+  [Fintype G]
+  [Fintype ↥C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [Fintype ↥C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CosetQuadratic.lean:21:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.restrictAdd`:
+  [Fintype G]
+  [Fintype ↥C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [Fintype ↥C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CosetQuadratic.lean:25:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.restrictAddR`:
+  [Fintype G]
+  [Fintype ↥C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [Fintype ↥C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CosetQuadratic.lean:32:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.coset_energy_eq`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CosetQuadratic.lean:47:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.twisted_unit`:
+  [Fintype G]
+  [Fintype ↥C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [Fintype ↥C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CosetQuadratic.lean:59:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/CosetQuadratic.lean:59:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'NaturalClock.coset_energy_eq' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.twisted_unit' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.coset_card_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.zero_coset_suffices' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,21 @@
+graph/WalshPermutationRows.lean:23:67: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/WalshPermutationRows.lean:75:55: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/WalshPermutationRows.lean:76:69: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.walsh_high_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_singleton_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_singleton_high' depends on axioms: [propext, Classical.choice, Quot.sound]

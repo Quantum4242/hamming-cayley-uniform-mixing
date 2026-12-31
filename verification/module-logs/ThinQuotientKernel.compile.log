@@ -1,0 +1,23 @@
+graph/ThinQuotientKernel.lean:61:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.zero_parity_even`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientKernel.lean:72:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.one_parity_odd`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ThinQuotient.relation_projection' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.relation_double' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.zero_parity_even' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.one_parity_odd' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.even_mask_zero' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.even_mask_one' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.independent_relation_zero' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.circuit_even_relation' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.circuit_relation_shape' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.relation_zero_word' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.circuit_double_word' depends on axioms: [propext, choice, Quot.sound]

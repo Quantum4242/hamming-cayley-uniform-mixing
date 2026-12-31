@@ -1,0 +1,5 @@
+'NaturalClock.mixedEmbed_bij' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.coords_twice' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.coords_bit' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.chi_four_double' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.flip_mixedEmbed' depends on axioms: [propext, choice, Quot.sound]

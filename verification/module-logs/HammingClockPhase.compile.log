@@ -1,0 +1,17 @@
+graph/HammingClockPhase.lean:29:4: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/HammingClockPhase.lean:66:15: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/HammingClockPhase.lean:68:4: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NaturalClock.binary_scalar' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.quaternary_scalar' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.hamming_quotient_phase' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.binary_quotient_phase' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.quaternary_quotient_phase' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ternaryRoot_sum' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ternary_scalar' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ternary_quotient_phase' depends on axioms: [propext, choice, Quot.sound]

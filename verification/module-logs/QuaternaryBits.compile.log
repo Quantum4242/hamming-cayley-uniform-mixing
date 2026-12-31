@@ -1,0 +1,6 @@
+'NaturalClock.double_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.double_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.double_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.qsign_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.qsign_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.qsign_pm' depends on axioms: [propext, Classical.choice, Quot.sound]

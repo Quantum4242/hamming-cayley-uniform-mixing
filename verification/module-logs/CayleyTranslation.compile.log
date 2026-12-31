@@ -1,0 +1,25 @@
+graph/CayleyTranslation.lean:81:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.ham_inj_of_distance`:
+  [Fintype W]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CayleyTranslation.lean:87:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.ham_nonzero_image_of_distance`:
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CayleyTranslation.lean:95:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.quotient_symmetric`:
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'NaturalClock.cayley_exp_translation' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ordinary_translation' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.along_difference_weight' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ham_inj_of_distance' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ham_nonzero_image_of_distance' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.quotient_translation' depends on axioms: [propext, choice, Quot.sound]

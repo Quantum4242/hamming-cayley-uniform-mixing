@@ -1,0 +1,10 @@
+graph/ThinQuotientCircuitBorel.lean:77:22: warning: This simp argument is unused:
+  hN
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [← mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThinQuotient.corr_real_integrable' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.positive_integrable_obstruction' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.circuit_borel_law' depends on axioms: [propext, choice, Quot.sound]

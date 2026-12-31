@@ -1,0 +1,5 @@
+'NaturalClock.Moment.mono_sum_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.quadratic_binary_gram_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.quadratic_toggle_preserves_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.firstFun_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.corr2_polar' depends on axioms: [propext, Classical.choice, Quot.sound]

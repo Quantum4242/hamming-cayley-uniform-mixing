@@ -1,0 +1,35 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+graph/SwitchClockReadout.lean:84:13: warning: This simp argument is unused:
+  Complex.add_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.mul_re, Complex.exp_re, Complex.mul_re, Complex.mul_im, Complex.I_re, Complex.I_im,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.intCast_re, Complex.intCast_im, Complex.neg_re, Complex.neg_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchClockReadout.lean:86:22: warning: This simp argument is unused:
+  Complex.intCast_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.mul_re, Complex.exp_re, Complex.mul_re, Complex.mul_im, Complex.I_re,
+    Complex.I_im, Complex.ofReal_re, Complex.ofReal_im, Complex.intCast_im, Complex.neg_re, Complex.neg_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchClockReadout.lean:86:41: warning: This simp argument is unused:
+  Complex.intCast_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.mul_re, Complex.exp_re, Complex.mul_re, Complex.mul_im, Complex.I_re,
+    Complex.I_im, Complex.ofReal_re, Complex.ofReal_im, Complex.intCast_re, Complex.neg_re, Complex.neg_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SwitchIntegerData.root_four' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.fiber_hist' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.lock_corr' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.delta_block' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.exceptional_lowDelta' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,39 @@
+graph/StructuralPeriodicCore.lean:47:37: warning: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+graph/StructuralPeriodicCore.lean:50:0: warning: automatically included section variable(s) unused in theorem `PeriodicMixing.convexReadout_continuous`:
+  [Fintype X]
+  [CompactSpace D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] [CompactSpace D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/StructuralPeriodicCore.lean:72:49: warning: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+graph/StructuralPeriodicCore.lean:92:0: warning: automatically included section variable(s) unused in theorem `PeriodicMixing.periodic_range_compact`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/StructuralPeriodicCore.lean:100:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'PeriodicMixing.compact_convex_range' depends on axioms: [propext, choice, Quot.sound]
+'PeriodicMixing.periodic_limit_instant' depends on axioms: [propext, choice, Quot.sound]
+'PeriodicMixing.periodic_limit_random' depends on axioms: [propext, choice, Quot.sound]
+'SwitchCorrelation.realFeature_periodic' depends on axioms: [propext, choice, Quot.sound]
+'SwitchCorrelation.periodic_cayley_approx_instant' depends on axioms: [propext, choice, Quot.sound]
+'SwitchCorrelation.periodic_cayley_approx_random' depends on axioms: [propext, choice, Quot.sound]

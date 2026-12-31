@@ -1,0 +1,6 @@
+'NaturalClock.IndependentWalsh.axis_borel_lock' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.axis_ium_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.pure_axis_ium_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.pure_axis_borel_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.axis_clocks_gcd' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.axis_no_atomless' depends on axioms: [propext, choice, Quot.sound]

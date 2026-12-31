@@ -1,0 +1,27 @@
+graph/ThinQuotientApprox.lean:49:11: warning: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+graph/ThinQuotientApprox.lean:90:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+graph/ThinQuotientApprox.lean:92:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'ThinQuotient.mixed_spectrum_integer' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.finiteLaw_probability' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.finiteLaw_integral' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.ordinary_thin_approx_instant_iff' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.ordinary_thin_approx_random_iff' depends on axioms: [propext, choice, Quot.sound]

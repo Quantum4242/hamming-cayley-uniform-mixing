@@ -1,0 +1,36 @@
+graph/IndependentWalshConstruction.lean:37:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/IndependentWalshConstruction.lean:43:36: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/IndependentWalshConstruction.lean:67:26: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/IndependentWalshConstruction.lean:177:13: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd, dot_zero_r, add_zero, dot_putOffset]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/IndependentWalshConstruction.lean:177:22: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst, dot_zero_r, add_zero, dot_putOffset]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.IndependentWalsh.axisEmbed_exists' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.putOffset_at' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.putOffset_axis_zero' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.dot_putOffset' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.axisRep_inj' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.bentPairReps_disjoint' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.axisFiber_bentPairReps' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.bentRep_Walsh' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.scale_odd_clock' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.bent_construct_actual' depends on axioms: [propext, choice, Quot.sound]

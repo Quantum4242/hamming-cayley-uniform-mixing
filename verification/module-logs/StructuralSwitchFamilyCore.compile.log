@@ -1,0 +1,17 @@
+graph/StructuralSwitchFamilyCore.lean:120:51: warning: This simp argument is unused:
+  UniformAt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [UniformLaw, Fintype.sum_unique, one_mul, forall_const, zero_lt_one, true_implies] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/StructuralSwitchFamilyCore.lean:121:4: warning: This simp argument is unused:
+  true_implies
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [UniformLaw, Fintype.sum_unique, one_mul, UniformAt, forall_const, zero_lt_one] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SwitchIntegerData.switch_finite_law_iff' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.switch_instantaneous_iff' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.switch_two_clock' depends on axioms: [propext, choice, Quot.sound]

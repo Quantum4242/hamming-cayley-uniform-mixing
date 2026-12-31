@@ -1,0 +1,4 @@
+'NaturalClock.walsh_ch_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walshSign_mod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walshCoeff_mod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_even_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]

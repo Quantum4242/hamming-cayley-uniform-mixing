@@ -1,0 +1,28 @@
+graph/InvolutionMomentSupport.lean:26:18: warning: This simp argument is unused:
+  bitLift_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0, h1, bitLift]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/InvolutionMomentSupport.lean:32:15: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0, hz, bitLift]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/InvolutionMomentSupport.lean:51:15: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.Moment.first_support0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.second_support0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.quadratic_support_toggle_preserves_binary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NaturalClock.Moment.star_second_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.star_first' depends on axioms: [propext, Classical.choice, Quot.sound]

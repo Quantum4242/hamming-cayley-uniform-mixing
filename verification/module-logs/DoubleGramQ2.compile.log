@@ -1,0 +1,6 @@
+'NaturalClock.coord_pair_term' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.coord_invol_term' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.coord_derivative' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.triangular_inj' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.derivative_iff_double_gram' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.Q2_double_Gram' depends on axioms: [propext, choice, Quot.sound]

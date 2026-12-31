@@ -1,0 +1,5 @@
+'NaturalClock.unit_re_gap' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.unit_re_gap_zero' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.saturatedCost_nonneg' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.saturatedCost_zero' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.weighted_saturation' depends on axioms: [propext, choice, Quot.sound]

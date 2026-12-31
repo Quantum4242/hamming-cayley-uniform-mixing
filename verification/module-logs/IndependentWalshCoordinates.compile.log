@@ -1,0 +1,6 @@
+'NaturalClock.IndependentWalsh.bitsEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.IndependentWalsh.tripleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.IndependentWalsh.charLabel_add_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.IndependentWalsh.chi_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.IndependentWalsh.ch_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.IndependentWalsh.mixed_label_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

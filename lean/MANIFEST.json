@@ -1,0 +1,2430 @@
+{
+  "snapshot_ref": "v1.0.0-source",
+  "targets": [
+    "CrossBlockContraction",
+    "CrossBlockEndpoint",
+    "CrossBlockExplicitBase",
+    "CrossBlockInteracting",
+    "CrossBlockLock",
+    "CrossBlockRandomOnly",
+    "CrossBlockResources",
+    "EighthClockBorel",
+    "EighthClockGraph",
+    "EighthClockInverseDesign",
+    "EighthClockInvolutionPhase",
+    "EighthClockLaw",
+    "EighthClockOuterLaw",
+    "EighthClockParity",
+    "EighthClockQuadratic",
+    "EighthClockRankOneAmplitude",
+    "EighthClockRankOneCover",
+    "EighthClockRankOneGraph",
+    "EighthClockRankOneModular",
+    "EighthClockRankOneParity",
+    "EighthClockRankOneRoot",
+    "EighthClockRowRank",
+    "EighthClockSector",
+    "EighthClockSectorGraph",
+    "EighthClockTranslation",
+    "IndependentWalshArithmetic",
+    "IndependentWalshBasisLift",
+    "IndependentWalshBasisTransport",
+    "IndependentWalshBent",
+    "IndependentWalshConstruction",
+    "IndependentWalshCoordinates",
+    "IndependentWalshDyadic",
+    "IndependentWalshEndpoint",
+    "IndependentWalshFastest",
+    "IndependentWalshFourModes",
+    "IndependentWalshGeneral",
+    "IndependentWalshLaw",
+    "IndependentWalshLock",
+    "IndependentWalshReadout",
+    "IndependentWalshScalar",
+    "IndependentWalshSharpBound",
+    "IndependentWalshSpectrum",
+    "InvolutionMomentBias",
+    "InvolutionMomentCoeff",
+    "InvolutionMomentComplete",
+    "InvolutionMomentExtension",
+    "InvolutionMomentHighBias",
+    "InvolutionMomentLift",
+    "InvolutionMomentQuadratic",
+    "InvolutionMomentRankOne",
+    "InvolutionMomentRankSix",
+    "InvolutionMomentRankZero",
+    "InvolutionMomentSupport",
+    "InvolutionMomentTransport",
+    "InvolutionMomentXor",
+    "StructuralBorelCore",
+    "StructuralPeriodicCore",
+    "StructuralSwitchFamilyCore",
+    "StructuralSwitchProductCore",
+    "ThinQuotientApprox",
+    "ThinQuotientBasis",
+    "ThinQuotientBorel",
+    "ThinQuotientBoundary",
+    "ThinQuotientCircuit",
+    "ThinQuotientCircuitBorel",
+    "ThinQuotientCircuitClock",
+    "ThinQuotientComplete",
+    "ThinQuotientEndpoint",
+    "ThinQuotientFilter",
+    "ThinQuotientGramLock",
+    "ThinQuotientGraphCut",
+    "ThinQuotientKernel",
+    "ThinQuotientLift",
+    "ThinQuotientObstruction",
+    "ThinQuotientPhysical",
+    "ThinQuotientScalar",
+    "ThinQuotientSystematic",
+    "ThinQuotientSystematicCut",
+    "ThinQuotientTransport",
+    "WalshPermutationBaseThree",
+    "WalshPermutationBlockLock",
+    "WalshPermutationBlockProduct",
+    "WalshPermutationClock",
+    "WalshPermutationCoeffUnique",
+    "WalshPermutationEvenThree",
+    "WalshPermutationGraph",
+    "WalshPermutationIncidence",
+    "WalshPermutationIncidenceGlobal",
+    "WalshPermutationIncidenceLocal",
+    "WalshPermutationInvolPad",
+    "WalshPermutationInvolPadEndpoint",
+    "WalshPermutationLaw",
+    "WalshPermutationLock",
+    "WalshPermutationMarginal",
+    "WalshPermutationPadding",
+    "WalshPermutationPaddingClock",
+    "WalshPermutationPaddingLock",
+    "WalshPermutationParity",
+    "WalshPermutationReadout",
+    "WalshPermutationRowLock",
+    "WalshPermutationRows",
+    "WalshPermutationThreeRows"
+  ],
+  "records": [
+    {
+      "module": "BasisParityReadout",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "0f3d7731e3100de5e94351c73fbb6e168138b6f3685bc20227bd41175a56ab7c",
+      "imports": [
+        "ClockSaturation"
+      ],
+      "same_tier_imports": [
+        "ClockSaturation"
+      ],
+      "git_blob_sha": "65b14c649e658e6cad3ec2238ea6b844df516a71",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "BentCayleyBridge",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "28e50903b6441d8b62e0abcf6fbfa944e7677a2c03c9830dd1c2846c9b35a941",
+      "imports": [
+        "CayleyPhysical",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "same_tier_imports": [
+        "CayleyPhysical"
+      ],
+      "git_blob_sha": "8c84eb292f78d6adb771f8bd1a0b74dcf6be986b",
+      "origin_repo": "Quantum4242/nonintegral-cayley-uniform-mixing",
+      "origin_ref": "0469f87c9f67e0ddb5342252c0ba88c8794ad275",
+      "origin_path": "lean/BentCayleyBridge.lean"
+    },
+    {
+      "module": "BentFourier",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "f38b430f5665f2c9bc60a8ed24ef52ebb670f83db14ccc031b78a766b8944d2e",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Analysis.Normed.Group.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "fbf9028135d04c935091630ba6a967af8b4ea49b",
+      "origin_repo": "Quantum4242/nonintegral-cayley-uniform-mixing",
+      "origin_ref": "0469f87c9f67e0ddb5342252c0ba88c8794ad275",
+      "origin_path": "lean/BentFourier.lean"
+    },
+    {
+      "module": "CayleyCorrelationLaw",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "b88f2c635da755b19f29672afab551b62671397a2548a0d07a254443d40348ad",
+      "imports": [
+        "ExponentFourGraph",
+        "RelationFiniteLaw"
+      ],
+      "same_tier_imports": [
+        "ExponentFourGraph",
+        "RelationFiniteLaw"
+      ],
+      "git_blob_sha": "2d58cf60f57df63e293f5301651955004b1ff668",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "CayleyPhysical",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "b6a6c86f8e4904a64a038bce0242279d5d89df17f986a1a9602a79fd267ad952",
+      "imports": [
+        "BentFourier",
+        "CyclePilotMatrix",
+        "Mathlib.Tactic.Ring"
+      ],
+      "same_tier_imports": [
+        "BentFourier",
+        "CyclePilotMatrix"
+      ],
+      "git_blob_sha": "f14574cd916041f0e26e27e54997c2d47dc32512",
+      "origin_repo": "Quantum4242/nonintegral-cayley-uniform-mixing",
+      "origin_ref": "0469f87c9f67e0ddb5342252c0ba88c8794ad275",
+      "origin_path": "lean/CayleyPhysical.lean"
+    },
+    {
+      "module": "CayleyQuotient",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "6342370dd0d91ec90f9d3ce490e7cda78ee692453861e05f7bf697f20b6ab81f",
+      "imports": [
+        "CayleyPhysical",
+        "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+        "Mathlib.Combinatorics.SimpleGraph.Cayley",
+        "QuotientEvolution"
+      ],
+      "same_tier_imports": [
+        "CayleyPhysical",
+        "QuotientEvolution"
+      ],
+      "git_blob_sha": "0efaab2fb057ad56654512f8299b359e0d80a990",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "CayleyTranslation",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "286bb738a6fe28c4dcf7c6a6081cb1d358da0995650a2138cde10b26d088de8d",
+      "imports": [
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.LinearAlgebra.Matrix.Reindex",
+        "PhasePolarity"
+      ],
+      "same_tier_imports": [
+        "PhasePolarity"
+      ],
+      "git_blob_sha": "9aeaad4c596f6fe667eac5f594a2f965ca610a56",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "ClockSaturation",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "e4dbdb7afcb2d00393460621374790e7468f4c6acacf7c158fa66c715be9bcbd",
+      "imports": [
+        "OddClockQ2"
+      ],
+      "same_tier_imports": [
+        "OddClockQ2"
+      ],
+      "git_blob_sha": "6e97c0efb4d381b219e90f4fe253ee47b0d75b33",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "CosetQuadratic",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "26e86c95121d28197ea20dbd1ac548db5ad384ec1078dc552aff2604719ba1c6",
+      "imports": [
+        "QuadraticGauss"
+      ],
+      "same_tier_imports": [
+        "QuadraticGauss"
+      ],
+      "git_blob_sha": "7538aa385f20def06f8c04711f781359fcdbe69c",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "CrossBlockContraction",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "daa5d192bf804653a5e5c1e1bdfc7581d8c1f92a3f9da088da87eea63efdbfee",
+      "imports": [
+        "CrossBlockEndpoint"
+      ],
+      "same_tier_imports": [
+        "CrossBlockEndpoint"
+      ],
+      "git_blob_sha": "3d0a93cde555c4d1699b9903e6307ce17da1bb8e",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "CrossBlockEndpoint",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "0f8d4d6a7fbbede3113b4fbc7205db3ea733d42d15ea7295b5ad1d5da3ac83b9",
+      "imports": [
+        "CrossBlockLock"
+      ],
+      "same_tier_imports": [
+        "CrossBlockLock"
+      ],
+      "git_blob_sha": "ee375dcb477c80fef4fba7a48e6b603859cd0e5f",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "CrossBlockExplicitBase",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "393ad6c3097a9e0101b7ff110ca6e79bc51bd085043576cfb767165504b4065c",
+      "imports": [
+        "CrossBlockContraction"
+      ],
+      "same_tier_imports": [
+        "CrossBlockContraction"
+      ],
+      "git_blob_sha": "74ac1b5a54c636311732485d79e4c9854a27d05b",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "CrossBlockInteracting",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "7e8aa8f82c1d4173bd615d1111e1c97300c645e14b4678f2e624fe919629b23d",
+      "imports": [
+        "CrossBlockExplicitBase"
+      ],
+      "same_tier_imports": [
+        "CrossBlockExplicitBase"
+      ],
+      "git_blob_sha": "298d6fdfee0093fa0023b12341de05aff3a0c1a9",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "CrossBlockLock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "40be0359a0df493cb7528f1d5fda1dc2ab541a02c80fe34ce85148f7c3eef47f",
+      "imports": [
+        "EighthClockGraph",
+        "StructuralBorelCore",
+        "StructuralSwitchProductCore"
+      ],
+      "same_tier_imports": [
+        "EighthClockGraph",
+        "StructuralBorelCore",
+        "StructuralSwitchProductCore"
+      ],
+      "git_blob_sha": "47f655c7d8d26fd498fa4e22330cd39e54a25a61",
+      "import_only_change_from_source_sha256": "e3ecb09c13c818bd031052cabf5c5ce8b4d25fd13298bd236838a6fc45d0ace0",
+      "changed_imports": [
+        "import SwitchBorelSupport -> import StructuralBorelCore",
+        "add import StructuralSwitchProductCore"
+      ],
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "CrossBlockRandomOnly",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "4c3241a8fd64d806476aa00b6a75964d33f2419b08a52e0c8a83fe25263b2300",
+      "imports": [
+        "CrossBlockInteracting"
+      ],
+      "same_tier_imports": [
+        "CrossBlockInteracting"
+      ],
+      "git_blob_sha": "243051a0c00addc39f35bfa8ab91490cf4ba61cd",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "CrossBlockResources",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "fc0a6669aae1d0199e30698aa5d6fda6056f23026e1dce465d3f368e4bb237cc",
+      "imports": [
+        "CrossBlockRandomOnly"
+      ],
+      "same_tier_imports": [
+        "CrossBlockRandomOnly"
+      ],
+      "git_blob_sha": "5ee6c4f73a9a1ff4a6117ea7fd7af2e66f2710a7",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "CyclePilotMatrix",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "0d36442bba3459103cde280c64950e35d5eae68d873da0c5a27a34fa9fba1995",
+      "imports": [
+        "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+        "Mathlib.Analysis.SpecialFunctions.Exponential",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "59e4e4fe1fc5d46b116218ef50b460c2dc998340",
+      "origin_repo": "Quantum4242/nonintegral-cayley-uniform-mixing",
+      "origin_ref": "0469f87c9f67e0ddb5342252c0ba88c8794ad275",
+      "origin_path": "lean/CyclePilotMatrix.lean"
+    },
+    {
+      "module": "DoubleGramMatrix",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "01ebdf787028453db6f537f5f417bcb10eec635ee18cface72ff0667ad98414b",
+      "imports": [
+        "DoubleGramQ2",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+      ],
+      "same_tier_imports": [
+        "DoubleGramQ2"
+      ],
+      "git_blob_sha": "5cff27ea26ec5bf3ea311a379a447ac9eabedf96",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "DoubleGramQ2",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "d765ccd62faa140c220aeec31a0637f72c8e5f49665e46508963c06508c8acbb",
+      "imports": [
+        "TorsionCoordinates"
+      ],
+      "same_tier_imports": [
+        "TorsionCoordinates"
+      ],
+      "git_blob_sha": "3e9296a75d151eed9fbac3f5a4b34004077c5b6f",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "EighthClockBorel",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "5b704922324c44d7e5e92c5fa5f5d678852a7c2f39fb100684ebde16f4b80cb9",
+      "imports": [
+        "EighthClockLaw"
+      ],
+      "same_tier_imports": [
+        "EighthClockLaw"
+      ],
+      "git_blob_sha": "325070c19173a3b98622d68d893409730f5df65b",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockGraph",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "ecfc5cb6cc5604c045cfef74da6ea0cb1b1f4f9878b4a0e98d20e86e1d566c99",
+      "imports": [
+        "EighthClockBorel",
+        "MixedCayley"
+      ],
+      "same_tier_imports": [
+        "EighthClockBorel",
+        "MixedCayley"
+      ],
+      "git_blob_sha": "6d031dfc48e982e64c6cf5950e66eff1e2df2e5f",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockInverseDesign",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "e99b70a2e256a64284d03938f4629a6a4e4f7cd80c93599023e003ebc4b42fc0",
+      "imports": [
+        "EighthClockRankOneRoot",
+        "InvolutionMomentComplete"
+      ],
+      "same_tier_imports": [
+        "EighthClockRankOneRoot",
+        "InvolutionMomentComplete"
+      ],
+      "git_blob_sha": "051d499c587d758b2e7f1900a3e4f4668fe32d5c",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockInvolutionPhase",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "fc762fdbae2bfbe9106e6e633a762934065aa13c7bb1904ea1fc3b8bba5c0956",
+      "imports": [
+        "EighthClockRankOneGraph",
+        "InvolutionMomentXor"
+      ],
+      "same_tier_imports": [
+        "EighthClockRankOneGraph",
+        "InvolutionMomentXor"
+      ],
+      "git_blob_sha": "435a020619f1add7bf35683dec69439b72f09e39",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockLaw",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "43c5ed7ec4a657f0883896ae27d01ae6cc9ba86d9da3585d29fbbf38c95ea26d",
+      "imports": [
+        "EighthClockParity",
+        "StructuralBorelCore"
+      ],
+      "same_tier_imports": [
+        "EighthClockParity",
+        "StructuralBorelCore"
+      ],
+      "git_blob_sha": "d23d33219c3fd791fefb979f39a299399f2c50c4",
+      "import_only_change_from_source_sha256": "3e90979953d35b81285345e21681a6c9f9524e41a5b9d792fae9418f0709df88",
+      "changed_imports": [
+        "import SwitchBorelSupport -> import StructuralBorelCore"
+      ],
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockOuterLaw",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "d6d29be6d5c752bff2114d933feacc384e0de5b0c246aac4fd3e3c1d61456240",
+      "imports": [
+        "EighthClockSectorGraph"
+      ],
+      "same_tier_imports": [
+        "EighthClockSectorGraph"
+      ],
+      "git_blob_sha": "8115270d05858a201663bbc0a960d26a4d1e80d8",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockParity",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "fad4962c8d81a933bd06b032e7c46ac404f108264d41b83e4c1514f55b8e9f83",
+      "imports": [
+        "EighthClockTranslation"
+      ],
+      "same_tier_imports": [
+        "EighthClockTranslation"
+      ],
+      "git_blob_sha": "005580209fa644faf72d17cee4f7425f5a7a19ff",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockQuadratic",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "9b122861146d693c7eab825fb611065f037363e393828e04dc98aaa6dc65d6c0",
+      "imports": [
+        "EighthClockSectorGraph",
+        "WalshPermutationClock"
+      ],
+      "same_tier_imports": [
+        "EighthClockSectorGraph",
+        "WalshPermutationClock"
+      ],
+      "git_blob_sha": "25c92ed814b4b144c9526f9b10ea6892e7c1fc12",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockRankOneAmplitude",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "e164e6f8a61e0508d9b83534ee2e841516707fffc4eafcd9f493af5611463516",
+      "imports": [
+        "EighthClockInvolutionPhase"
+      ],
+      "same_tier_imports": [
+        "EighthClockInvolutionPhase"
+      ],
+      "git_blob_sha": "36fb29fc631b8e3829f4cc103a8835df12dfb58e",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockRankOneCover",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "b1196d4b8be0ced874542ad8326af85b973c0f3111577913c5af09e26121e42a",
+      "imports": [
+        "EighthClockOuterLaw",
+        "EighthClockRowRank"
+      ],
+      "same_tier_imports": [
+        "EighthClockOuterLaw",
+        "EighthClockRowRank"
+      ],
+      "git_blob_sha": "e981d6f1b5261638a31d8693079743b6ee1eedac",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockRankOneGraph",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "dac19ef368c43e55bc276518e27f38ba0e44da0cabf70ad96c5bcf5826bcbf6e",
+      "imports": [
+        "EighthClockRankOneCover"
+      ],
+      "same_tier_imports": [
+        "EighthClockRankOneCover"
+      ],
+      "git_blob_sha": "82acc507035366be845c8b95a76e62c201a3b21c",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockRankOneModular",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "2998a556f9a7f539fdc0f75a09cf406ed550b7d5e9dc6f0aa594300bc38927d7",
+      "imports": [
+        "EighthClockInverseDesign",
+        "EighthClockRankOneParity"
+      ],
+      "same_tier_imports": [
+        "EighthClockInverseDesign",
+        "EighthClockRankOneParity"
+      ],
+      "git_blob_sha": "f4a307d0a3aae4c2b679f68a4f2568553698d3c8",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockRankOneParity",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "8eff88324dbe68b51f4b94f49441aa144b893154af031db24765c0eb3ec4e3ce",
+      "imports": [
+        "EighthClockRankOneRoot"
+      ],
+      "same_tier_imports": [
+        "EighthClockRankOneRoot"
+      ],
+      "git_blob_sha": "630caf8c2b1e6743df36538e134fe643a83351a2",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockRankOneRoot",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "4a1590aa37cb09f79f25d969cb18f56db2f7c23bef0a0ed7d9cf40633aeb5eb8",
+      "imports": [
+        "EighthClockRankOneAmplitude"
+      ],
+      "same_tier_imports": [
+        "EighthClockRankOneAmplitude"
+      ],
+      "git_blob_sha": "840605272843ac6c610b3bafa1b908a7a98d0100",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockRowRank",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "306d930925c97d2b3f67fb6d8b032b276331410bff569bbfe26f874ca909a2f9",
+      "imports": [
+        "EighthClockQuadratic",
+        "Mathlib.GroupTheory.Index"
+      ],
+      "same_tier_imports": [
+        "EighthClockQuadratic"
+      ],
+      "git_blob_sha": "b9d004b0eb6ba0204edbaa60214552af87b8eadb",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockSector",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "23fc4177bb57815109ee790d86fa4f9585d386716e7e61f5c4dd3ec1f177e4c9",
+      "imports": [
+        "EighthClockBorel",
+        "WalshPermutationMarginal"
+      ],
+      "same_tier_imports": [
+        "EighthClockBorel",
+        "WalshPermutationMarginal"
+      ],
+      "git_blob_sha": "0bbaff999e40235707d0ab4997acdad7fa53850e",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockSectorGraph",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "69423cc675dee4a80e0046945e84b9cf0b797dcdac7b43e7483621d958d69dd3",
+      "imports": [
+        "EighthClockSector"
+      ],
+      "same_tier_imports": [
+        "EighthClockSector"
+      ],
+      "git_blob_sha": "278359eabe1bdff2e7210c3f21a41aae701e5978",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "EighthClockTranslation",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "1b50b1611d14a82c703d693ec8a29b53a40771d95fdab22074a62497fd136f02",
+      "imports": [
+        "CayleyCorrelationLaw",
+        "SwitchClockLogic"
+      ],
+      "same_tier_imports": [
+        "CayleyCorrelationLaw",
+        "SwitchClockLogic"
+      ],
+      "git_blob_sha": "a7756bfc6dd529a06db5a8f3ed932f535c87fc13",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ExponentFourGraph",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "d65d688f1c3f0e1b332b1eec83994b3fb727bced6129a771eb710db4503335ae",
+      "imports": [
+        "ExponentFourProduct"
+      ],
+      "same_tier_imports": [
+        "ExponentFourProduct"
+      ],
+      "git_blob_sha": "c5eb8c84e765d5cc9020bce0f8a99e3f0477c9f3",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "ExponentFourLayer",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "a7274b323648cd139e1c2bd119b68c2b0ca9304b5bdb5a724fb88b1f89048c8a",
+      "imports": [
+        "ExponentFourPhase"
+      ],
+      "same_tier_imports": [
+        "ExponentFourPhase"
+      ],
+      "git_blob_sha": "fa79deb401b9c307db28ddc6f8a00500368d466f",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "ExponentFourPhase",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "de0457606ff0bc72ff9670a4f0386615e699acfd47ef122daf84f49aa1bcd99b",
+      "imports": [
+        "LayeredCorrelation"
+      ],
+      "same_tier_imports": [
+        "LayeredCorrelation"
+      ],
+      "git_blob_sha": "0222ae4a820bd9ca8af89c1c9fee28c873aac2d3",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "ExponentFourProduct",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "01ec3ef1d4a5b24090f94f58b5c48d9d83ac20b8d1fa627654eb79d4025b711b",
+      "imports": [
+        "ExponentFourLayer"
+      ],
+      "same_tier_imports": [
+        "ExponentFourLayer"
+      ],
+      "git_blob_sha": "d2a53a9a23b0ceef0047e042f62d328d7aa6041e",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "FiberReadout",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "55a156b7b6eeb19fc80ffa111c541c63e6d170cc57b1a9dc30a398ef70d5e703",
+      "imports": [
+        "HammingClockPhase",
+        "Mathlib.GroupTheory.Index"
+      ],
+      "same_tier_imports": [
+        "HammingClockPhase"
+      ],
+      "git_blob_sha": "68bb1fd0f02d881ac6bcf8ca75edaef35abcf375",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "HammingClockPhase",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "a50617bd36572973bfeb2970ff88e9d14ae21677fb7bb801c61f8a92b0829f3f",
+      "imports": [
+        "HammingQuotientPhysical"
+      ],
+      "same_tier_imports": [
+        "HammingQuotientPhysical"
+      ],
+      "git_blob_sha": "4c16021a3e4e007a0de2f197419e04e7023d7ae6",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "HammingFourier",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "1b37b1ecc17b1995abf0bd092d6bba0a36505a13224e24ba9ee8ab5591a9ebb6",
+      "imports": [
+        "BentCayleyBridge",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "same_tier_imports": [
+        "BentCayleyBridge"
+      ],
+      "git_blob_sha": "d34544e4b3737b316403b004c07e834bf716781a",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "HammingQuotientPhysical",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "9e1f19ee1ff5cfdcf73041aa22c8dbb99ed1d851a5b07fe4f57c76f571946f51",
+      "imports": [
+        "CayleyQuotient",
+        "CosetQuadratic",
+        "HammingFourier"
+      ],
+      "same_tier_imports": [
+        "CayleyQuotient",
+        "CosetQuadratic",
+        "HammingFourier"
+      ],
+      "git_blob_sha": "e3a2722ec445a8ab2e90e399c1bcd18375e847a5",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "IndependentWalshArithmetic",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "61dd1ae3f8b89f2b0298bb03cb68e53a8576072c733ded44a9b74841beb4537e",
+      "imports": [
+        "Mathlib.Algebra.GCDMonoid.Finset",
+        "Mathlib.Algebra.Ring.Int.Parity",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex",
+        "Mathlib.Data.Nat.Prime.Basic",
+        "Mathlib.Tactic"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "fa0d3b2a747a51809dc9cc4a2a19c25dac0effc6",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshBasisLift",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "97013985aa9066e750e44c48fa8f946c4b85809fb25f161274d1f64dcfbbd3f7",
+      "imports": [
+        "IndependentWalshDyadic"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshDyadic"
+      ],
+      "git_blob_sha": "970d6a5d65654d1eb5b3e63538986d3b49e7f8ae",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshBasisTransport",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "bee047ea990ac90962e07e43d2aa50420e542b5338957f08805d1b69327c3067",
+      "imports": [
+        "IndependentWalshBasisLift"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshBasisLift"
+      ],
+      "git_blob_sha": "aa2a3033ed8138e5cb7595f750db03cf2a2e60b4",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshBent",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "385a7e0c6991aa1547feaefb492f5ede5e62215d76967f01a81d291bbdfbe0f1",
+      "imports": [
+        "IndependentWalshDyadic",
+        "Mathlib.Algebra.Ring.Int.Parity"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshDyadic"
+      ],
+      "git_blob_sha": "d3416e0c69573e649d84132425eb51841e9241e8",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshConstruction",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "2d91574a7ad9c0f414a802a3d989b398eec3c4a5f8e589b7b91b1b294f4de2f5",
+      "imports": [
+        "IndependentWalshBent",
+        "IndependentWalshSharpBound"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshBent",
+        "IndependentWalshSharpBound"
+      ],
+      "git_blob_sha": "ceecc672284453b399a79bdf94164af2e1e41f34",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshCoordinates",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "cd6eca02b02fa566c4f0fc4bacb23df42258569cc182783d2599f5081073ea62",
+      "imports": [
+        "BasisParityReadout",
+        "Mathlib.Tactic",
+        "TorsionCoordinates"
+      ],
+      "same_tier_imports": [
+        "BasisParityReadout",
+        "TorsionCoordinates"
+      ],
+      "git_blob_sha": "4a6d079cadc18aa1ae3fd8a992378b0d3fa04fa9",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshDyadic",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "c7f3c859f251fc1e987b3394847fe4201a7967a6433d7f14cd4f9ff3269ab77a",
+      "imports": [
+        "IndependentWalshEndpoint"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshEndpoint"
+      ],
+      "git_blob_sha": "97bac3796ffa688350087349033e93c7edfa2830",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshEndpoint",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "8cad7912ae7643aa9a3c750f8578be3077b69a26f9aa9ebaa43866ed5a11ea79",
+      "imports": [
+        "IndependentWalshLaw",
+        "IndependentWalshReadout"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshLaw",
+        "IndependentWalshReadout"
+      ],
+      "git_blob_sha": "64174e899937e3c1ec5a6cb372e0335cc7377ebd",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshFastest",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "5746024ce09e2378fa1bfc8927be1cad047b9781de1dea2c88dc0b3d9a527a11",
+      "imports": [
+        "IndependentWalshConstruction"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshConstruction"
+      ],
+      "git_blob_sha": "df00eb8383fe263270d4fee7d2c4a8c054194eb4",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshFourModes",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "459275767e65a6457abb9d8d33eaf301b39062f7ea400f7ebefd0b75a4e6a39e",
+      "imports": [
+        "IndependentWalshDyadic",
+        "StructuralPeriodicCore"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshDyadic",
+        "StructuralPeriodicCore"
+      ],
+      "git_blob_sha": "4829ab72f9dbde36002dcb56adb8fa0350980f77",
+      "import_only_change_from_source_sha256": "3c39b5815836e6c57c3e0d251a381383d428616c4c30edddf51aba3d7b3ad8d0",
+      "changed_imports": [
+        "import SwitchApproximation -> import StructuralPeriodicCore"
+      ],
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshGeneral",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "31168b4f544952fa1908dc3879c3adffefb964c005f8a2a3f167b973fa9bc5db",
+      "imports": [
+        "IndependentWalshBasisTransport",
+        "IndependentWalshFastest",
+        "IndependentWalshFourModes"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshBasisTransport",
+        "IndependentWalshFastest",
+        "IndependentWalshFourModes"
+      ],
+      "git_blob_sha": "6ea039eef789bc055f8af4ef30b17a4cfdb8e7b3",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshLaw",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "f251e8c20039b598fac61f9ed76953f3dcaee2e75eb52431d0396e5f25a22cfd",
+      "imports": [
+        "IndependentWalshLock"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshLock"
+      ],
+      "git_blob_sha": "6f33f6106c7e77c4a4994031f93396ddd960122a",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshLock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "bb351451675ba6c292a41ece926aab488b4b4184f91340b36697c569a0242267",
+      "imports": [
+        "IndependentWalshArithmetic",
+        "IndependentWalshCoordinates",
+        "IndependentWalshScalar",
+        "StructuralBorelCore"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshArithmetic",
+        "IndependentWalshCoordinates",
+        "IndependentWalshScalar",
+        "StructuralBorelCore"
+      ],
+      "git_blob_sha": "81af4f90f97e9b394932dd0bdf415385a078454e",
+      "import_only_change_from_source_sha256": "46983bc172d38a74e0ef01d78322ab458007683d119b12f8f29c710d658e03a4",
+      "changed_imports": [
+        "import SwitchBorelSupport -> import StructuralBorelCore"
+      ],
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshReadout",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "d3c8327dba0fbb07e54d6150084d92b88530fa6d06b1719fe473f7b689fd8e84",
+      "imports": [
+        "IndependentWalshSpectrum"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshSpectrum"
+      ],
+      "git_blob_sha": "061769ece251e80fb43ed0b1d59c28aa8147bf7f",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshScalar",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "03cfcc8c081c36ea8e509b427d2a8b85a2a83490c994f06b0ab38f7f52d98f7e",
+      "imports": [
+        "BasisParityReadout",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex",
+        "Mathlib.Tactic"
+      ],
+      "same_tier_imports": [
+        "BasisParityReadout"
+      ],
+      "git_blob_sha": "b852ac0ddf613f56a775a68f822b78b9ef98214c",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshSharpBound",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "5bb9899908278cd15c4075853614a4798d33c37782b9fc76d88115a6bb062ae0",
+      "imports": [
+        "IndependentWalshDyadic"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshDyadic"
+      ],
+      "git_blob_sha": "a9ce188feb5673438019f30c784d229389a472f7",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "IndependentWalshSpectrum",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "66d6dde0d5aa375a1b7ca8a8e55bbb14f6a8dcbaf44828de29788bb4cdd091f4",
+      "imports": [
+        "IndependentWalshCoordinates",
+        "IndependentWalshLock",
+        "IndependentWalshScalar"
+      ],
+      "same_tier_imports": [
+        "IndependentWalshCoordinates",
+        "IndependentWalshLock",
+        "IndependentWalshScalar"
+      ],
+      "git_blob_sha": "c1962498d77c06602cc4bfb32fc0e21827515470",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentBias",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "631d3b9c9577ec9dceecf8aa7860719befb91de61231995ed345e375032ac254",
+      "imports": [
+        "InvolutionMomentRankOne",
+        "QuadraticGauss"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentRankOne",
+        "QuadraticGauss"
+      ],
+      "git_blob_sha": "2e6aac7e07bb15ecff653d22ed0ad8df295acf7f",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentCoeff",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "743d207723ce9e2c0ed5b7b59b5f0ca3ab4a85929d5cfdafc0fe5be0a8d5f37b",
+      "imports": [
+        "InvolutionMomentRankOne"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentRankOne"
+      ],
+      "git_blob_sha": "5f94d4a65482f706ba117c2fdabd95d3d82badb6",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentComplete",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "7314706aa20b96227cec9602fe5a1fecf40f33a9159a039fe0bc14d428e9e969",
+      "imports": [
+        "InvolutionMomentHighBias"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentHighBias"
+      ],
+      "git_blob_sha": "59926b159c916bd015f42b6e64e343b0a9e2d17a",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentExtension",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "f154e14e3f0191c55ec33e38c029475f0a740cd599846015e99eda83e7c8b9d0",
+      "imports": [
+        "InvolutionMomentLift"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentLift"
+      ],
+      "git_blob_sha": "12ff8ea5cd8ce4fc2e5a5dc04ce562ea5d3e80d0",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentHighBias",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "450c96cf429733c88b9628526e05181b9867e71e2bd62db9aa2d72ccef71045e",
+      "imports": [
+        "InvolutionMomentBias",
+        "InvolutionMomentRankSix"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentBias",
+        "InvolutionMomentRankSix"
+      ],
+      "git_blob_sha": "94bacb0f1b6462ec650a7dd36319c14917e03e08",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentLift",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "2a7dfdd78476bbf87fa717e4713b6e826cae905491d1918135e965925013c751",
+      "imports": [
+        "InvolutionMomentXor"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentXor"
+      ],
+      "git_blob_sha": "7bb23321edd563e4424e19d287a9e811f41366e9",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentQuadratic",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "47677981e9ad6f6897da5937e6ec1e51fccb27073e70a0f11b70aadf350b984d",
+      "imports": [
+        "InvolutionMomentExtension"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentExtension"
+      ],
+      "git_blob_sha": "11cd8dd32679c9d002e4970050e86ea3f43ee32c",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentRankOne",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "e38eae5a17d6749852ad34a393f5899fc71abfc6db3829c6f1ca645a4adadce8",
+      "imports": [
+        "InvolutionMomentRankZero"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentRankZero"
+      ],
+      "git_blob_sha": "58ed6bbaa58838a8aa1029436798a34697610c0d",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentRankSix",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "df1d01faa44240f277b9818856acc504498d8d3c58d3351243d0eecf8f4f0f25",
+      "imports": [
+        "InvolutionMomentCoeff",
+        "QuadraticGauss"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentCoeff",
+        "QuadraticGauss"
+      ],
+      "git_blob_sha": "7382b5837e2f17c51b86b49222b4fe2169d8d8ac",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentRankZero",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "7bc455d66fb503efa1afb36111452a12e2d6993e0c3c3e2e3be3538de49c3bcb",
+      "imports": [
+        "InvolutionMomentTransport"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentTransport"
+      ],
+      "git_blob_sha": "ec585fce5fbed5d7e8ebbf40fe37100859775ed8",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentSupport",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "9c88eb0c2cdd50ce1b8ecfd884cab34c93503c672c89d02c2ff4734650f4a613",
+      "imports": [
+        "InvolutionMomentQuadratic"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentQuadratic"
+      ],
+      "git_blob_sha": "35f7761e976294229d5ab2caefda2eb900b120f2",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentTransport",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "b26f95af5eaaef6a8dd4a7a1e8f42c96faff06f161c05af1886345b94b2afa6b",
+      "imports": [
+        "InvolutionMomentSupport"
+      ],
+      "same_tier_imports": [
+        "InvolutionMomentSupport"
+      ],
+      "git_blob_sha": "68a1dc6db130350fbe036b0497797df37e972dfe",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "InvolutionMomentXor",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "d705d7d75edfb91b18b8a38c90e7b3c8dcf0c3ef6e4f2934b38fb57ca68fddff",
+      "imports": [
+        "QuaternaryBits"
+      ],
+      "same_tier_imports": [
+        "QuaternaryBits"
+      ],
+      "git_blob_sha": "6c3b86683b94d3b08c64e01aa89ef1a25b50424b",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "LayeredCorrelation",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "25afa75089d99949921833db8d80286218b40a9837d17f64defcfd4852666b71",
+      "imports": [
+        "Q1Complete"
+      ],
+      "same_tier_imports": [
+        "Q1Complete"
+      ],
+      "git_blob_sha": "47d765f4459d401bbdcf4cc9def888b910148bc4",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "MixedCayley",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "46c5241198adcbf1c79dd76b3f9e2f35c9532159dce0864f49172aff2ac3fbf0",
+      "imports": [
+        "ExponentFourGraph"
+      ],
+      "same_tier_imports": [
+        "ExponentFourGraph"
+      ],
+      "git_blob_sha": "716571ab6b54bdc16947a60db8867311f31000f8",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "OddClockQ2",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "c1abfebcdb6e1f80c75ba82f7995d576ddd4547a416166844537d4078e96eb22",
+      "imports": [
+        "DoubleGramMatrix"
+      ],
+      "same_tier_imports": [
+        "DoubleGramMatrix"
+      ],
+      "git_blob_sha": "2da208ad7a4c3eb711073dcbf11052ee9996f0cf",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "PhasePolarity",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "b63006e50e24bf3ac7675ceb52874294638a7c4c6e94b2078377b9603e34b27b",
+      "imports": [
+        "FiberReadout",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "same_tier_imports": [
+        "FiberReadout"
+      ],
+      "git_blob_sha": "9646d5d460de245b7f9098bcb088055eb7b5b65b",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "Q1Complete",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "ebd8023c29f1cfc6c955a8f86a78281cc6beceefc6f7ef1c36a63598f30b5a6e",
+      "imports": [
+        "Q1Quaternary"
+      ],
+      "same_tier_imports": [
+        "Q1Quaternary"
+      ],
+      "git_blob_sha": "6cc2c26813df1b9fcb62b093f6b2e5439e733586",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "Q1Field",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "729feec06f01996c234f2c93d2302b119f754774a9c55612659f0ad338afd41f",
+      "imports": [
+        "CayleyTranslation"
+      ],
+      "same_tier_imports": [
+        "CayleyTranslation"
+      ],
+      "git_blob_sha": "9d572005420ba36528cd9fb975db667a5a24415e",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "Q1Quaternary",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "d92089e3d02389fec225fd0246ad767f6058e169ea5c22209864ed4e1851c7b4",
+      "imports": [
+        "SurvivorCount"
+      ],
+      "same_tier_imports": [
+        "SurvivorCount"
+      ],
+      "git_blob_sha": "b4f437f9f97800f0b5cc482c2af181a0562453d3",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "QuadraticGauss",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "35dd1a3cfb72763d9252dc847c47ac45715a6dcd895a012ca649331fdb4f1566",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+        "Mathlib.Tactic.Ring"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "c6c5e2fad946d31f30672260d974fa425b1a796b",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "QuaternaryBits",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "cbd6098abea928fc80dd5bfc82c26153b5a48579075a74df8896109b80e4e6c5",
+      "imports": [
+        "Q1Field"
+      ],
+      "same_tier_imports": [
+        "Q1Field"
+      ],
+      "git_blob_sha": "54a890cc9de952d17f1deaffba1f732b1a854c91",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "QuaternaryFiber",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "1daf4a87c7bd1a35099fa1ef20c201a3bd5cac90ed6b8ff346db90ed6e299590",
+      "imports": [
+        "QuaternaryBits"
+      ],
+      "same_tier_imports": [
+        "QuaternaryBits"
+      ],
+      "git_blob_sha": "8253dc0bee08861e001a35d866a60f30c87a5c6b",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "QuotientEvolution",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "0a76a06ecf2f12b1b38a97eb9da2d67361e6f5fce18d72ced16f3b790faca3af",
+      "imports": [
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+        "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "e78a195cf25bc6dec788c13b15d87cbad192e5d8",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "RelationCollision",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "c1f2c9976797b779faa98c438153314bb976469c5006ebd5cfe578530289f420",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring",
+        "RelationContraction"
+      ],
+      "same_tier_imports": [
+        "RelationContraction"
+      ],
+      "git_blob_sha": "01085b938f17cfed79a91ab2289c27f2f39e9d51",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "RelationContraction",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "745e0070410fa40591d023a563d7087fb5b161fec80893252e0109872e1b1a51",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "RelationKernel"
+      ],
+      "same_tier_imports": [
+        "RelationKernel"
+      ],
+      "git_blob_sha": "f4164e9727b7c9589374426a88bdc8990d363f51",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "RelationCyclicSource",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "bf05bcfa06aec030dc807f85c9746c89b2f2f374627c1c881280c3a916f6492f",
+      "imports": [
+        "CayleyQuotient",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Tactic.Ring",
+        "RelationCollision"
+      ],
+      "same_tier_imports": [
+        "CayleyQuotient",
+        "RelationCollision"
+      ],
+      "git_blob_sha": "bdab1210e9ecc0c71bb0a23e6bc08fd07f6fe7c3",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "RelationFiniteLaw",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "a618043d8a0131a16a9e555abb85ffe17a16a9ab36a8cc24b503793088ee1999",
+      "imports": [
+        "RelationPresentation"
+      ],
+      "same_tier_imports": [
+        "RelationPresentation"
+      ],
+      "git_blob_sha": "741051f2a818bb05cdbdcf4252ae318062fbbc2a",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "RelationKernel",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "092d382e59e20e3f6e572ceae51a6c54c28068da960d1984b461e37109c80868",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Group.Subgroup.Ker",
+        "Mathlib.Data.Fintype.BigOperators"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "50b3f65e9305ed0140db4f14469b2c409dcbdb71",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "RelationPhysical",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "12ba7cc9e7d20e5954ea93d1bb13ee88d83d2dade2dc8304a07a82c7a82aafd3",
+      "imports": [
+        "CayleyTranslation",
+        "Mathlib.Analysis.Matrix.Normed",
+        "RelationCyclicSource"
+      ],
+      "same_tier_imports": [
+        "CayleyTranslation",
+        "RelationCyclicSource"
+      ],
+      "git_blob_sha": "0dbf094d8d925514206f1e12d62bb4f9724ea401",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "RelationPresentation",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "92a37d0686ce1fe0ece677133f97c10968b0b871880b4441e2d18853d2b65d78",
+      "imports": [
+        "Mathlib.GroupTheory.OrderOfElement",
+        "RelationPhysical"
+      ],
+      "same_tier_imports": [
+        "RelationPhysical"
+      ],
+      "git_blob_sha": "01af2cbf13630b302227c38b53d270c7dba16157",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "StructuralBorelCore",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "5281690a40d4953d671e4e581e716b8c5ff0ee63e76158bd8dddeb403c57cff3",
+      "imports": [
+        "CayleyCorrelationLaw",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Measure.Typeclasses.Probability"
+      ],
+      "same_tier_imports": [
+        "CayleyCorrelationLaw"
+      ],
+      "git_blob_sha": "a4d4b1e21245e59d15f27ffc93ffc583420b07cb",
+      "derived_from": "Previous generic SwitchBorelSupport API, independently re-proved via prior Cayley mass/Fourier readout",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "StructuralPeriodicCore",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "1aaad15f28e9dc67d619446aa206bdd2faf3488dd6d6b633c567b5c3bc22567a",
+      "imports": [
+        "Mathlib.Algebra.Field.Periodic",
+        "Mathlib.Analysis.Convex.Caratheodory",
+        "Mathlib.Analysis.Convex.StdSimplex",
+        "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+        "StructuralBorelCore"
+      ],
+      "same_tier_imports": [
+        "StructuralBorelCore"
+      ],
+      "git_blob_sha": "772634eeba303bd3d736a973b7c0d90c6e81d086",
+      "derived_from": "Exact earlier ApproxInstant/ApproxRandom/CayleyOrdinaryLaw/TimeDomain.domain definitions and certified SwitchApproximation proof bodies; narrowed imports",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "StructuralSwitchFamilyCore",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "5c01ed62984b3c5a7308d674273e54c3040aa96a3f449a4807c6f1dd3301a72a",
+      "imports": [
+        "SwitchBlockReadout"
+      ],
+      "same_tier_imports": [
+        "SwitchBlockReadout"
+      ],
+      "git_blob_sha": "4683cc812954c82efc6f5322f7be2a36c73248db",
+      "derived_from": "Previous certified SwitchFamilyEndpoint/SwitchProductPhase/SwitchProductEndpoint, scope-preserving extraction",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "StructuralSwitchProductCore",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "f5f8d91167d08f315b81c723fdf27b1dcbb6a8bb32861a9edc3f35fc4dcebdd6",
+      "imports": [
+        "StructuralSwitchFamilyCore"
+      ],
+      "same_tier_imports": [
+        "StructuralSwitchFamilyCore"
+      ],
+      "git_blob_sha": "4f29ad30c87acab7c5f70dc1ed4dc2df11a12ad1",
+      "derived_from": "Previous certified SwitchFamilyEndpoint/SwitchProductPhase/SwitchProductEndpoint, scope-preserving extraction",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "SurvivorCount",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "58edc148ef92b722a767b4ec21599e63af18a978c4d15ffc8fa5677935d65853",
+      "imports": [
+        "Mathlib.GroupTheory.OrderOfElement",
+        "QuaternaryFiber"
+      ],
+      "same_tier_imports": [
+        "QuaternaryFiber"
+      ],
+      "git_blob_sha": "a3970c94fb062a6e64479cb70b7311ca14743e31",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "SwitchBlockReadout",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "0c2f3f26ab92459daa69fc284859df9489e69c537533d5b5448b09f0c9a49524",
+      "imports": [
+        "SwitchClockReadout"
+      ],
+      "same_tier_imports": [
+        "SwitchClockReadout"
+      ],
+      "git_blob_sha": "cf73f2a9c93436f4140e3705719a8d324aa91301",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "SwitchClockLogic",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "413c38d071f6cd03e7ff217c8304e29e76e7e6bb805335fee1fc9f10c1643506",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex",
+        "Mathlib.Tactic"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "be20152692f037e4e669923796a66660737c2af8",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "SwitchClockReadout",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "b0b9034bd6a5edbacb48e9e10e608e79c4ea048cbf79526aff6742d9d44a62a1",
+      "imports": [
+        "SwitchClockLogic",
+        "SwitchFastTable",
+        "SwitchSpectrum"
+      ],
+      "same_tier_imports": [
+        "SwitchClockLogic",
+        "SwitchFastTable",
+        "SwitchSpectrum"
+      ],
+      "git_blob_sha": "82327b07c97e0371f232c17f4f9089a17eb56a45",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "SwitchFastTable",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "df533531fb93768f576725050f96f531ef34e5d58665fa051b26e55fb27c7555",
+      "imports": [
+        "SwitchIntegerBase"
+      ],
+      "same_tier_imports": [
+        "SwitchIntegerBase"
+      ],
+      "git_blob_sha": "69f92feb495224721b9a5dce098317bc6b44d823",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "SwitchIntegerBase",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "5e53b5361b7ee0bf7d385084a987a3ab9b4e5a641e676cc1d8f48936089b48b9",
+      "imports": [
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Tactic"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "086594c36abcbbee86f33c31b6e92689c4180dee",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "SwitchSpectrum",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "f46fe226ea0a1356ac96738444843c4306c16d39636a199b5fcce8fa7acdca44",
+      "imports": [
+        "CayleyCorrelationLaw",
+        "SwitchIntegerBase"
+      ],
+      "same_tier_imports": [
+        "CayleyCorrelationLaw",
+        "SwitchIntegerBase"
+      ],
+      "git_blob_sha": "4d7dc85f174f1426b54b11d63c4354863fcda31b",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "ThinQuotientApprox",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "0200083b19e263a328a9ac4297aa950c90fc17cb9f2a248c0d693fc173ede3b8",
+      "imports": [
+        "StructuralPeriodicCore",
+        "ThinQuotientComplete"
+      ],
+      "same_tier_imports": [
+        "StructuralPeriodicCore",
+        "ThinQuotientComplete"
+      ],
+      "git_blob_sha": "0fa8ca11ae8e508750dee40692a2d53110537812",
+      "import_only_change_from_source_sha256": "e237ba0f1779ae26303b97c52824a69b38865267de52c3905eebdc02f60cc07c",
+      "changed_imports": [
+        "add import StructuralPeriodicCore"
+      ],
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientBasis",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "6159f73e4ca162fdb06018d4735461f77b896f583f0dd20ba6ff634a5e8f0522",
+      "imports": [
+        "Mathlib.LinearAlgebra.Basis.Basic",
+        "Mathlib.LinearAlgebra.Dimension.Finite",
+        "ThinQuotientTransport"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientTransport"
+      ],
+      "git_blob_sha": "c640973c0ec8da9ce7253e8e3883c6584bacadba",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientBorel",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "e6fe111e6565f3046e856b8714f24602512899cb591c6e0df07c913f14d1d468",
+      "imports": [
+        "StructuralBorelCore",
+        "ThinQuotientEndpoint"
+      ],
+      "same_tier_imports": [
+        "StructuralBorelCore",
+        "ThinQuotientEndpoint"
+      ],
+      "git_blob_sha": "4874aa9037bec1917b01ac68f886ca87c325a6c8",
+      "import_only_change_from_source_sha256": "ec99c4bf57d85053f8d19dcc8866b31312cebc4d4221f90e33bf3f4e1f950b50",
+      "changed_imports": [
+        "import SwitchBorelSupport -> import StructuralBorelCore"
+      ],
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientBoundary",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "665873353834beeb99db7be748ead677695fad5c46f45ee23b33670a8059f133",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Tactic"
+      ],
+      "same_tier_imports": [],
+      "git_blob_sha": "e3bb4a7f94c589aceeda9d01e2b9d7c7c5426e71",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientCircuit",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "01868e7cd85499c36e7bbaf9fe674898a19dd161f7a2cc2d32bb28131dd52d03",
+      "imports": [
+        "ThinQuotientEndpoint"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientEndpoint"
+      ],
+      "git_blob_sha": "7dc8c6e0fe6e83ccd7cb516d4364aaa5d861b6b2",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientCircuitBorel",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "c4c854bb5cbc054660bc2cf81545bb55ac15b8608e3a27a024f12d7f9ef0ac5a",
+      "imports": [
+        "ThinQuotientCircuitClock"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientCircuitClock"
+      ],
+      "git_blob_sha": "785ba0e9b34caf8683f125880f32d1023cc9cfb7",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientCircuitClock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "c9aeefb26a3f554b6d780d41ca3e7537b1a0140f46cc6bd56e63f7775fba1ecc",
+      "imports": [
+        "ThinQuotientBorel",
+        "ThinQuotientCircuit"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientBorel",
+        "ThinQuotientCircuit"
+      ],
+      "git_blob_sha": "25ad2d475cc8cd2ec5705a1e537e7f5f5fb00eff",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientComplete",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "a343960f24e920c21ee203b893df7b791ff9e0b8b6f743817a26bdcb2c3b7e4e",
+      "imports": [
+        "ThinQuotientObstruction"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientObstruction"
+      ],
+      "git_blob_sha": "926d226b6133779078fc72718a611a0a54d710a4",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientEndpoint",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "598a61e61b06c5e6f7ac6080f4ec09fc1a62613fdd57fb25605f85ca9af0f786",
+      "imports": [
+        "ThinQuotientKernel",
+        "ThinQuotientScalar"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientKernel",
+        "ThinQuotientScalar"
+      ],
+      "git_blob_sha": "72a2678eb4aa6b47b267fdbebc8044eefed5a05a",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientFilter",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "470b894a17c6479d65a3220d955185bcdf0367f2dcc1b1d9dd27f3fcd9fc7674",
+      "imports": [
+        "CayleyCorrelationLaw",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic"
+      ],
+      "same_tier_imports": [
+        "CayleyCorrelationLaw"
+      ],
+      "git_blob_sha": "e81ee61fac72465d8eb34bfbc16ec56e0b3b1359",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientGramLock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "6e8046c8fca0ff775c5ad5b2469ca18edd35c5314056317c0903b1f0d68afd67",
+      "imports": [
+        "OddClockQ2",
+        "ThinQuotientCircuitBorel"
+      ],
+      "same_tier_imports": [
+        "OddClockQ2",
+        "ThinQuotientCircuitBorel"
+      ],
+      "git_blob_sha": "6d08bddeefbc322c94a3f0a585a836bba0ec3700",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientGraphCut",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "283c366b7dba2e4eefaff5a1fed4811ca6df25ab05b5292348af3ed76a9ef35b",
+      "imports": [
+        "ThinQuotientLift"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientLift"
+      ],
+      "git_blob_sha": "073ee703829b85a48b9e082d8c66bf28bfe972d9",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientKernel",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "104b91b254e29462f8be5484355a57ae49e7e09e13c1ef84af0ed90f920c294f",
+      "imports": [
+        "DoubleGramQ2",
+        "ThinQuotientPhysical"
+      ],
+      "same_tier_imports": [
+        "DoubleGramQ2",
+        "ThinQuotientPhysical"
+      ],
+      "git_blob_sha": "4880d2827419f116462c902dc7c2029e53738f37",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientLift",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "f57b660db4c7157058c6cc3c6fb2b8d0397deb0485a0584907720a146c02c5a2",
+      "imports": [
+        "ThinQuotientBasis",
+        "ThinQuotientGramLock"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientBasis",
+        "ThinQuotientGramLock"
+      ],
+      "git_blob_sha": "44f76df63cfb7b21dae83ec8ddc6ab1c31b7edf5",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientObstruction",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "61c63a01f6abda195f3daeb8d711bcb5a5359bba5ebbcfafdbc6474de0bc51c2",
+      "imports": [
+        "Mathlib.LinearAlgebra.Dual.Lemmas",
+        "ThinQuotientGraphCut"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientGraphCut"
+      ],
+      "git_blob_sha": "f0b1dc81e46506de30644cf316373a618af61e48",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientPhysical",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "3e9e3679f7ce9c249bf44049dac6e56cecb227a65ede170f53db6b90915103bd",
+      "imports": [
+        "ThinQuotientFilter"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientFilter"
+      ],
+      "git_blob_sha": "7f80e8dfd80df5b5cfc509ed0e6819a31bfcdee2",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientScalar",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "7f0aa709de186c397ace6558c9ab0b5349ce05f885864e92e52400ae7a26927f",
+      "imports": [
+        "SwitchClockLogic"
+      ],
+      "same_tier_imports": [
+        "SwitchClockLogic"
+      ],
+      "git_blob_sha": "0c2d254cbd38ea9d967fa2207e9763d0f655a300",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientSystematic",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "afb5c2117ba9cae70fddb3c5b5e7b1e7ba0b742364a428181d239008153d8001",
+      "imports": [
+        "Mathlib.Data.ZMod.Basic",
+        "ThinQuotientBoundary"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientBoundary"
+      ],
+      "git_blob_sha": "520a17bafeda94309deda09f910a902e5e5c3934",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientSystematicCut",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "963f58ac44942693c1af4807b2a251e6afd24a8505587f0ad686eb31f5c099bb",
+      "imports": [
+        "ThinQuotientSystematic"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientSystematic"
+      ],
+      "git_blob_sha": "91fd4faab8d7bfae3d0ea276f1ca1ad03cf396fd",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "ThinQuotientTransport",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "2f0bcc7c1c1c31f32633c1a48843470b9e78219e78b8972719ce671b66dcf984",
+      "imports": [
+        "ThinQuotientSystematicCut"
+      ],
+      "same_tier_imports": [
+        "ThinQuotientSystematicCut"
+      ],
+      "git_blob_sha": "b769ec1e35b7c57f4351534a9c2f5447772cfb50",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "TorsionCoordinates",
+      "tier": "graph",
+      "kind": "prior graph",
+      "sha256": "613c4710be7277d22c99bbdcf533d4fc1cb2a942eb6935fb9558435a3a39ea31",
+      "imports": [
+        "MixedCayley"
+      ],
+      "same_tier_imports": [
+        "MixedCayley"
+      ],
+      "git_blob_sha": "85abdf6e2270513b4425975b1abcfaafecae9738",
+      "source_provenance": "previous graph-side proof asset"
+    },
+    {
+      "module": "WalshPermutationBaseThree",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "0b6c8898ce72a52992f10589ab826f405ff13934bf852ffd00bbe5f919ef6f8f",
+      "imports": [
+        "WalshPermutationEvenThree",
+        "WalshPermutationPaddingLock"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationEvenThree",
+        "WalshPermutationPaddingLock"
+      ],
+      "git_blob_sha": "9db490ba9326f3f6a8617345cdfd9c969989b69c",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationBlockLock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "1056109540da2e0d09d435e20a1cbb1bbc792543cfc8c181e06fd6ea0e1324b0",
+      "imports": [
+        "WalshPermutationBlockProduct",
+        "WalshPermutationCoeffUnique"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationBlockProduct",
+        "WalshPermutationCoeffUnique"
+      ],
+      "git_blob_sha": "749623375110d4d1959ec2cb0c7b8833bdd3582b",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationBlockProduct",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "b0beb0ea398e23c3ada4ca80e4a850431f57be70243dd6c3ce22be56a26f73fb",
+      "imports": [
+        "WalshPermutationBaseThree"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationBaseThree"
+      ],
+      "git_blob_sha": "714c9a223aa7083391f6048cf9ca50d62bcfca82",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationClock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "86c98d0dfc0d1749799f1569a886445f0290859bb116109f5d2017e08e4158b8",
+      "imports": [
+        "WalshPermutationGraph"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationGraph"
+      ],
+      "git_blob_sha": "638f148a7aa4c019c24a9de866a4caa6a2ea3953",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationCoeffUnique",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "ccee3f9573d9d09f974656a66c7a09c372c77b8d1b0badb2acb86ffd06e82936",
+      "imports": [
+        "WalshPermutationBaseThree"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationBaseThree"
+      ],
+      "git_blob_sha": "2d39e3f7cfa5c79b3481f0f07f82a701619a1adc",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationEvenThree",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "5421b02326d571704bb0cccdc163675d3f02e921f660921a56310e9e33ea4afa",
+      "imports": [
+        "WalshPermutationIncidenceGlobal"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationIncidenceGlobal"
+      ],
+      "git_blob_sha": "688e1b8bb0f91ec29196d8247f560dce32059367",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationGraph",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "090833c91d19fc46f2af6c12d89a614b536ac17e3016019e81251441e69ccba7",
+      "imports": [
+        "MixedCayley",
+        "WalshPermutationReadout"
+      ],
+      "same_tier_imports": [
+        "MixedCayley",
+        "WalshPermutationReadout"
+      ],
+      "git_blob_sha": "26ed4691f80aa811e8084c4640eaec6e46f37497",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationIncidence",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "82b8c324af9eebbb69341a7092d1fe963b56e2f4b9923380bcb9d735a9857b24",
+      "imports": [
+        "WalshPermutationIncidenceLocal"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationIncidenceLocal"
+      ],
+      "git_blob_sha": "a4c0b20183a39a0ad1478043d88d8c13687ce065",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationIncidenceGlobal",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "d3ee614934a82d00d969fd7bc8ec56132a3a5d541e59afc87adcd7ddc0c14e9c",
+      "imports": [
+        "WalshPermutationIncidence",
+        "WalshPermutationRowLock"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationIncidence",
+        "WalshPermutationRowLock"
+      ],
+      "git_blob_sha": "a3daf9714f993e940b034a7dbbbb97aefc0e9750",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationIncidenceLocal",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "82b86ed25f1fb3f7d3cf35bf3bd4b48c7cf1ebb720d26991c7fa8ccccf32d798",
+      "imports": [
+        "Mathlib.Data.Fintype.Powerset",
+        "WalshPermutationParity"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationParity"
+      ],
+      "git_blob_sha": "a6c80635b1e9e0ae594b62f0d2fbc740415bfe21",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationInvolPad",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "8f547a4109beb364195cad8786ea1aca9e0a52b69274455f20de9b47e4514ec1",
+      "imports": [
+        "WalshPermutationBlockLock"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationBlockLock"
+      ],
+      "git_blob_sha": "209b08a0acabf84ea2b8c2b70742a8a486f3664f",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationInvolPadEndpoint",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "6e676598c152a0696d472bff6ee1539420bfe301152815f99bb9fa3a66ecf52d",
+      "imports": [
+        "WalshPermutationInvolPad"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationInvolPad"
+      ],
+      "git_blob_sha": "3e785951b5f977694f081302ca28b33df7b3ceeb",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationLaw",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "0f3f761d2e436915362a0234ed84538bdc2994abf11e54bbed20c675a60a6123",
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "WalshPermutationClock",
+        "WalshPermutationMarginal"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationClock",
+        "WalshPermutationMarginal"
+      ],
+      "git_blob_sha": "855364b0607dc1f7f53a6609c7e915b5e7468643",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationLock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "31c0207e64636300d4fc568996ff290843fbc33f41ce3b2f4ea8234e10424477",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+        "WalshPermutationReadout"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationReadout"
+      ],
+      "git_blob_sha": "4226fe13e49e219ab6cd6e5f0303087b14e82556",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationMarginal",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "0bde9801c3163a0e122679d9d4aaccb25103a00ce5474ace0c62e1bf4ac0808f",
+      "imports": [
+        "WalshPermutationGraph"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationGraph"
+      ],
+      "git_blob_sha": "29706df8c7cb7f51f3b78f10eb8d255a619bf59a",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationPadding",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "b8a36bef1caa24ec1594fd7e09fb16236634850f6713764b10ab4a069a56bf09",
+      "imports": [
+        "WalshPermutationLaw",
+        "WalshPermutationRows"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationLaw",
+        "WalshPermutationRows"
+      ],
+      "git_blob_sha": "65bac5310820c1b589e20194c6e7d8551769a362",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationPaddingClock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "9dffa03ebf9486373be6e1d238e3826a9c8e82a84d7de868e2d7cebfdf4d15bf",
+      "imports": [
+        "WalshPermutationClock",
+        "WalshPermutationPadding"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationClock",
+        "WalshPermutationPadding"
+      ],
+      "git_blob_sha": "f70e49363cfab65f83fa1424df8d0891be479cc7",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationPaddingLock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "7740f6b54291973ad0e6032db1010469ef57cfb4bd307d84f00f793242b97b54",
+      "imports": [
+        "SwitchClockLogic",
+        "WalshPermutationPaddingClock"
+      ],
+      "same_tier_imports": [
+        "SwitchClockLogic",
+        "WalshPermutationPaddingClock"
+      ],
+      "git_blob_sha": "6089d3d0fa8bea138a9762cee5033db0ad16bbff",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationParity",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "4d849ac26920813811d62410063f44b47b019550db59e521a081d96b2bf07ccd",
+      "imports": [
+        "WalshPermutationClock"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationClock"
+      ],
+      "git_blob_sha": "cf43eee62bb8a17d822d97916fbbbdcb1e37da55",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationReadout",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "321d7e9c9ffa76437a7f5a606e56ac06461d6afca35238803d15ec152c7ff8d3",
+      "imports": [
+        "BasisParityReadout",
+        "BentCayleyBridge",
+        "CayleyCorrelationLaw",
+        "QuaternaryBits"
+      ],
+      "same_tier_imports": [
+        "BasisParityReadout",
+        "BentCayleyBridge",
+        "CayleyCorrelationLaw",
+        "QuaternaryBits"
+      ],
+      "git_blob_sha": "414d5afa893f5c0f1598376ef2a1ad155fc31882",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationRowLock",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "3a97af486356fa245ab5e66bdc8b73aab2ec6c1a55cdc93b642d55d3267d4191",
+      "imports": [
+        "SwitchClockLogic",
+        "WalshPermutationLaw",
+        "WalshPermutationThreeRows"
+      ],
+      "same_tier_imports": [
+        "SwitchClockLogic",
+        "WalshPermutationLaw",
+        "WalshPermutationThreeRows"
+      ],
+      "git_blob_sha": "92a4ef64b1addbc6864607ea43afc5b8f2722fc5",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationRows",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "736b012ee4ff84fa5cc78215f358369e5c7eeb3370f658bd9b6a0f3033c36038",
+      "imports": [
+        "WalshPermutationLock",
+        "WalshPermutationMarginal",
+        "WalshPermutationParity"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationLock",
+        "WalshPermutationMarginal",
+        "WalshPermutationParity"
+      ],
+      "git_blob_sha": "9f5478d9911e1968078ebeaa40dcaaaa748c7e77",
+      "source_provenance": "structural proof suite"
+    },
+    {
+      "module": "WalshPermutationThreeRows",
+      "tier": "graph",
+      "kind": "new structural",
+      "sha256": "ac534b93b7d6e75966b2436424faf7a4a58f2dc4bee94497ffc748c3a34bd31e",
+      "imports": [
+        "WalshPermutationRows"
+      ],
+      "same_tier_imports": [
+        "WalshPermutationRows"
+      ],
+      "git_blob_sha": "09681c7e818aef08617a05da7f8c10bce20c4e11",
+      "source_provenance": "structural proof suite"
+    }
+  ],
+  "external_direct_imports": {
+    "graph": [
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.Field.Periodic",
+      "Mathlib.Algebra.GCDMonoid.Finset",
+      "Mathlib.Algebra.Group.Subgroup.Ker",
+      "Mathlib.Algebra.Ring.Int.Parity",
+      "Mathlib.Analysis.Convex.Caratheodory",
+      "Mathlib.Analysis.Convex.StdSimplex",
+      "Mathlib.Analysis.Matrix.Normed",
+      "Mathlib.Analysis.Normed.Algebra.MatrixExponential",
+      "Mathlib.Analysis.Normed.Group.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar",
+      "Mathlib.Analysis.SpecialFunctions.Exponential",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex",
+      "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+      "Mathlib.Combinatorics.SimpleGraph.Cayley",
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Data.Fintype.Powerset",
+      "Mathlib.Data.Fintype.Prod",
+      "Mathlib.Data.Nat.Prime.Basic",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Index",
+      "Mathlib.GroupTheory.OrderOfElement",
+      "Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional",
+      "Mathlib.LinearAlgebra.Basis.Basic",
+      "Mathlib.LinearAlgebra.Dimension.Finite",
+      "Mathlib.LinearAlgebra.Dual.Lemmas",
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+      "Mathlib.LinearAlgebra.Matrix.Notation",
+      "Mathlib.LinearAlgebra.Matrix.Reindex",
+      "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+      "Mathlib.MeasureTheory.Measure.Typeclasses.Probability",
+      "Mathlib.Tactic",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.FinCases",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.Tactic.Ring"
+    ],
+    "upstream": []
+  },
+  "lean_pin": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_pin": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+}

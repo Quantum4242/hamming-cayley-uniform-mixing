@@ -1,0 +1,23 @@
+graph/WalshPermutationIncidenceLocal.lean:42:95: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/WalshPermutationIncidenceLocal.lean:43:89: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/WalshPermutationIncidenceLocal.lean:44:98: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/WalshPermutationIncidenceLocal.lean:42:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+graph/WalshPermutationIncidenceLocal.lean:43:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+graph/WalshPermutationIncidenceLocal.lean:44:98: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'NaturalClock.walsh_ch4_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walshSign_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.offsetWord_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.localSigned_zero_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.local_four_offset_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]

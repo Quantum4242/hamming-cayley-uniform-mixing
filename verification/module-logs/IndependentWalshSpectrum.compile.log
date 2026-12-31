@@ -1,0 +1,48 @@
+graph/IndependentWalshSpectrum.lean:73:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/IndependentWalshSpectrum.lean:74:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/IndependentWalshSpectrum.lean:78:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/IndependentWalshSpectrum.lean:77:63: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/IndependentWalshSpectrum.lean:77:67: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/IndependentWalshSpectrum.lean:77:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+graph/IndependentWalshSpectrum.lean:132:31: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/IndependentWalshSpectrum.lean:134:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/IndependentWalshSpectrum.lean:144:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/IndependentWalshSpectrum.lean:152:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'NaturalClock.IndependentWalsh.signedChar_of_square_one' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.char_ebit' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.label_high_split' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.low_lift' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.double_base' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.base_square' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.pair_term' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.torsion_low_zero' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.invol_term' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.ebit_inj' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.basis_spectrum' depends on axioms: [propext, choice, Quot.sound]

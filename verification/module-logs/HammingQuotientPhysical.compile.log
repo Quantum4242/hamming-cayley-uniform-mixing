@@ -1,0 +1,4 @@
+'NaturalClock.hamDirections_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ham_zero' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.ham_symm' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.hamming_quotient_readout' depends on axioms: [propext, choice, Quot.sound]

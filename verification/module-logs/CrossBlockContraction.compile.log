@@ -1,0 +1,27 @@
+graph/CrossBlockContraction.lean:30:0: warning: automatically included section variable(s) unused in theorem `CrossBlock.coupling_low`:
+  [DecidableEq K]
+  [Nonempty K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] [Nonempty K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CrossBlockContraction.lean:45:0: warning: automatically included section variable(s) unused in theorem `CrossBlock.tupleLow_join`:
+  [Fintype K]
+  [DecidableEq K]
+  [Nonempty K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] [Nonempty K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/CrossBlockContraction.lean:47:0: warning: automatically included section variable(s) unused in theorem `CrossBlock.tupleLow_shift`:
+  [Fintype K]
+  [DecidableEq K]
+  [Nonempty K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] [Nonempty K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CrossBlock.torsion_dot_low' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.coupling_low' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.bare_atom' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.augmented_contracted_corr' depends on axioms: [propext, choice, Quot.sound]

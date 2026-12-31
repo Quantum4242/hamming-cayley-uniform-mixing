@@ -1,0 +1,11 @@
+graph/WalshPermutationMarginal.lean:53:8: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ch_norm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.walsh_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_normalized_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_physical_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SwitchIntegerData.level_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchIntegerData.lock_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

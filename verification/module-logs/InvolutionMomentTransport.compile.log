@@ -1,0 +1,18 @@
+graph/InvolutionMomentTransport.lean:82:10: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_zero, Finset.sum_ite_eq', doubleScalar_bitLift, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/InvolutionMomentTransport.lean:82:19: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_ite, Finset.sum_ite_eq', doubleScalar_bitLift, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.Moment.first_row_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.second_row_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.zero_gram_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.star_transport' depends on axioms: [propext, Classical.choice, Quot.sound]

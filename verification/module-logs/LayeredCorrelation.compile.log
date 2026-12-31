@@ -1,0 +1,27 @@
+graph/LayeredCorrelation.lean:37:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.fourier_inversion`:
+  bsymm
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit bsymm in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/LayeredCorrelation.lean:82:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.corr_layer`:
+  [Fintype ↥T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ↥T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/LayeredCorrelation.lean:94:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.corr_transport`:
+  [Fintype ↥T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ↥T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/LayeredCorrelation.lean:120:4: warning: Try this: intro h x y hxy
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'NaturalClock.fourierEnergy_corr' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.fourier_inversion' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.flat_iff_corr' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.corr_layer' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.corr_transport' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.layered_flat_iff' depends on axioms: [propext, choice, Quot.sound]

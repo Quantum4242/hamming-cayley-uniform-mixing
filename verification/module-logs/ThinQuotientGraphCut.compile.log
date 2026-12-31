@@ -1,0 +1,12 @@
+graph/ThinQuotientGraphCut.lean:22:69: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_apply, Pi.smul_apply, smul_eq_mul, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ThinQuotient.functionalVector_dot' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.cutEquiv' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.projected_independent_actual' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.projected_circuit_actual' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.cut_circuit_even' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,4 @@
+'NaturalClock.Moment.dotCorrection_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.correctionChar_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.linear_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.Moment.highCorrection_linear_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

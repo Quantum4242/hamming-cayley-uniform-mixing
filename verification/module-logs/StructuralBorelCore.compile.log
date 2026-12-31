@@ -1,0 +1,4 @@
+'SwitchCorrelation.probability_mass' depends on axioms: [propext, choice, Quot.sound]
+'SwitchCorrelation.probability_continuous' depends on axioms: [propext, choice, Quot.sound]
+'SwitchCorrelation.probability_integrable' depends on axioms: [propext, choice, Quot.sound]
+'SwitchCorrelation.real_corr_moment' depends on axioms: [propext, choice, Quot.sound]

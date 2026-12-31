@@ -1,0 +1,12 @@
+graph/EighthClockSector.lean:39:26: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+graph/EighthClockSector.lean:43:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'EighthClock.constant_fourier_iff' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.arbitrary_row_flat_iff' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.character_shift_corr' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.two_row_corr_criterion' depends on axioms: [propext, choice, Quot.sound]

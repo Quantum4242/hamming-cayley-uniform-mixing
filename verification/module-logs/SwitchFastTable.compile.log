@@ -1,0 +1,3 @@
+'SwitchIntegerData.count_eq_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchIntegerData.odd_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchIntegerData.even_table' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'NaturalClock.involAugmentedBlock_cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_cost_at_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_cost_integral_at_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_clock_of_coszero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.involAugmentedBlock_all_time_ium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.involAugmentedBlock_all_borel' depends on axioms: [propext, Classical.choice, Quot.sound]

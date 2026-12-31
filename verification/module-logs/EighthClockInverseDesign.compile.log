@@ -1,0 +1,2 @@
+'EighthClock.inverse_graph_condition' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.graph_inverse_design_ge_five' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,37 @@
+graph/RelationPresentation.lean:22:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.rep_mem`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationPresentation.lean:24:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.rep_min`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationPresentation.lean:50:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.zHom_one`:
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationPresentation.lean:55:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.zHom_injective`:
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/RelationPresentation.lean:79:0: warning: automatically included section variable(s) unused in theorem `RelationKernel.orbitSteps_symm`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RelationKernel.zHom_injective' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.orbitMap_inj' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.orbit_target_eq' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.orbitMap_surj' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.every_cayley_joint_criterion' depends on axioms: [propext, choice, Quot.sound]

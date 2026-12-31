@@ -1,0 +1,20 @@
+graph/ThinQuotientBoundary.lean:18:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.rightSymm_card`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientBoundary.lean:123:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'ThinQuotient.rightSymm_card' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.intersecting_rows' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.rightWord_single' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.rightWord_pair' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.minimal_single' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.minimal_intersecting_pair' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.systematic_obstructing_word' depends on axioms: [propext, choice, Quot.sound]

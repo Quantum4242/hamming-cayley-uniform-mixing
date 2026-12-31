@@ -1,0 +1,84 @@
+graph/ThinQuotientCircuit.lean:17:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.oddFlip_odd`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:20:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.oddFlip_ne`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:25:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.diff_even`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:26:64: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/ThinQuotientCircuit.lean:26:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+graph/ThinQuotientCircuit.lean:28:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.odd_relation_diff`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:53:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.flip_diff`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:76:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.odd_coeff`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:83:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.zero_coeff`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:87:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.two_coeff`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:91:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.nonempty_odd_ne_zero`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:95:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.nonempty_odd_ne_two`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientCircuit.lean:99:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.nonempty_zero_ne_two`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ThinQuotient.odd_relation_diff' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.oddFlip_relation' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.circuit_odd_pair' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.odd_coeff' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.circuit_filtered' depends on axioms: [propext, choice, Quot.sound]

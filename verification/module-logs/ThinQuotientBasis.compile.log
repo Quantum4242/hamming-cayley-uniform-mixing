@@ -1,0 +1,57 @@
+graph/ThinQuotientBasis.lean:37:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.basisFunctional_apply`:
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientBasis.lean:44:28: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Basis.equivFun_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/ThinQuotientBasis.lean:46:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.basis_cut_eq`:
+  [Fintype J]
+  [DecidableEq J]
+  [Fintype Y]
+  [DecidableEq Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] [Fintype Y] [DecidableEq Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientBasis.lean:73:0: warning: automatically included section variable(s) unused in theorem `ThinQuotient.basis_relation_eq`:
+  [DecidableEq J]
+  [DecidableEq Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] [DecidableEq Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+graph/ThinQuotientBasis.lean:168:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+graph/ThinQuotientBasis.lean:169:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+graph/ThinQuotientBasis.lean:172:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'ThinQuotient.basisFunctional_unit' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.basis_relation_eq' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.basis_thin_cut' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.spanning_thin_cut' depends on axioms: [propext, choice, Quot.sound]

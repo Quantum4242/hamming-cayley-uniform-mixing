@@ -1,0 +1,14 @@
+graph/EighthClockInvolutionPhase.lean:36:73: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/EighthClockInvolutionPhase.lean:36:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+graph/EighthClockInvolutionPhase.lean:119:2: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'EighthClock.invCount_mod' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.lowRow_inv_scaling' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.invPhase_pair_ratio' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.eighthRoot_real_zero_iff' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.pair_phase_update' depends on axioms: [propext, choice, Quot.sound]

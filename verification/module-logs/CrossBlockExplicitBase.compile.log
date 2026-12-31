@@ -1,0 +1,23 @@
+graph/CrossBlockExplicitBase.lean:38:82: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/CrossBlockExplicitBase.lean:121:83: warning: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/CrossBlockExplicitBase.lean:133:10: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [root_ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CrossBlock.Ibase_instant' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.block_uniform_corr' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.base_half_phase' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.weighted_local_table' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.weighted_hist' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.weighted_nonzero' depends on axioms: [propext, choice, Quot.sound]

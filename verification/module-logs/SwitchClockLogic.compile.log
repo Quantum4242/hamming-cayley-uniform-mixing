@@ -1,0 +1,54 @@
+graph/SwitchClockLogic.lean:92:13: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchClockLogic.lean:92:22: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchClockLogic.lean:118:16: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/SwitchClockLogic.lean:118:20: warning: Unused tactic linter: `split_ifs` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/SwitchClockLogic.lean:118:30: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/SwitchClockLogic.lean:118:34: warning: Unused tactic linter: `simp` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/SwitchClockLogic.lean:122:25: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/SwitchClockLogic.lean:139:46: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/SwitchClockLogic.lean:139:50: warning: Unused tactic linter: `try decide` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/SwitchClockLogic.lean:118:20: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+graph/SwitchClockLogic.lean:118:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+graph/SwitchClockLogic.lean:139:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+graph/SwitchClockLogic.lean:122:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SwitchClockLogic.forcing_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchClockLogic.locked_iff_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchClockLogic.cell_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchClockLogic.point_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchClockLogic.law_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchClockLogic.t1_t2_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchClockLogic.common_sign_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'NaturalClock.walsh_dot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_dot_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_clock_phase_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_graph_clock_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.walsh_graph_dyadic_classification' depends on axioms: [propext, Classical.choice, Quot.sound]

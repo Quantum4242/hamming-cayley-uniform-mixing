@@ -1,0 +1,4 @@
+'ThinQuotient.independent_integrable' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.independent_borel_law_lock' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.quarter_countable' depends on axioms: [propext, choice, Quot.sound]
+'ThinQuotient.no_atomless_quarter' depends on axioms: [propext, choice, Quot.sound]

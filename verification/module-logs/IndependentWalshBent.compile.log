@@ -1,0 +1,14 @@
+graph/IndependentWalshBent.lean:41:30: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+graph/IndependentWalshBent.lean:46:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'NaturalClock.IndependentWalsh.bent_full_sum' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.bent_twisted_sum' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.bent_indicator_split' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.bentWalsh_formula' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.bentQuotient_odd' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.bentWalsh_odd_scale' depends on axioms: [propext, choice, Quot.sound]

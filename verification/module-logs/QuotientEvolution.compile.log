@@ -1,0 +1,4 @@
+'NaturalClock.pow_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.exp_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.incidence_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.scaled_incidence_readout' depends on axioms: [propext, Classical.choice, Quot.sound]

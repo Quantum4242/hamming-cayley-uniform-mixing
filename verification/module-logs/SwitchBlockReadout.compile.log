@@ -1,0 +1,75 @@
+graph/SwitchBlockReadout.lean:21:83: warning: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:124:15: warning: This simp argument is unused:
+  neg_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_neg, sub_eq_add_neg, zpow_add₀ (root_ne t), mul_one, mul_neg_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:124:23: warning: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_add, sub_eq_add_neg, zpow_add₀ (root_ne t), mul_one, mul_neg_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:124:31: warning: This simp argument is unused:
+  sub_eq_add_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_add, neg_neg, zpow_add₀ (root_ne t), mul_one, mul_neg_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:124:68: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_add, neg_neg, sub_eq_add_neg, zpow_add₀ (root_ne t), mul_neg_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:124:76: warning: This simp argument is unused:
+  mul_neg_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_add, neg_neg, sub_eq_add_neg, zpow_add₀ (root_ne t), mul_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:141:15: warning: This simp argument is unused:
+  neg_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_neg, sub_eq_add_neg, zpow_add₀ (root_ne t), mul_one, mul_neg_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:141:23: warning: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_add, sub_eq_add_neg, zpow_add₀ (root_ne t), mul_one, mul_neg_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:141:68: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_add, neg_neg, sub_eq_add_neg, zpow_add₀ (root_ne t), mul_neg_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/SwitchBlockReadout.lean:141:76: warning: This simp argument is unused:
+  mul_neg_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_add, neg_neg, sub_eq_add_neg, zpow_add₀ (root_ne t), mul_one, zpow_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SwitchIntegerData.hist_reduce' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.odd_block_readout' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.odd_corr_locked' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.first_corr_locked' depends on axioms: [propext, choice, Quot.sound]
+'SwitchIntegerData.second_corr_locked' depends on axioms: [propext, choice, Quot.sound]

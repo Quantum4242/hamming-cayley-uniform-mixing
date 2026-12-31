@@ -1,0 +1,29 @@
+graph/IndependentWalshScalar.lean:54:59: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/IndependentWalshScalar.lean:54:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+graph/IndependentWalshScalar.lean:91:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/IndependentWalshScalar.lean:91:18: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/IndependentWalshScalar.lean:95:79: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+graph/IndependentWalshScalar.lean:95:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'NaturalClock.IndependentWalsh.phase_norm' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.phase_mul' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.phase_neg' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.phase_corr' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.phase_re' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.phase_neg_of_cos' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.phase_exp_odd' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.phase_sum' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.phase_factor' depends on axioms: [propext, choice, Quot.sound]

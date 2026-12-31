@@ -1,0 +1,34 @@
+graph/EighthClockRowRank.lean:44:23: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hn, ZMod.card] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/EighthClockRowRank.lean:110:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/EighthClockRowRank.lean:111:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+graph/EighthClockRowRank.lean:123:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/EighthClockRowRank.lean:124:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/EighthClockRowRank.lean:94:60: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EighthClock.polar_radical_eq_kernel' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.radical_rank_mul' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.energy_at_rank' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.actual_high_row_norm' depends on axioms: [propext, choice, Quot.sound]

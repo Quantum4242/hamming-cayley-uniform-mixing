@@ -1,0 +1,8 @@
+'NaturalClock.IndependentWalsh.low_smul' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.sum_ebits' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.low_liftBasisHom' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.liftBasisHom_double' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.liftBasisHom_inj' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.basisLift' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.low_basisLift_symm' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.low_mixedBasisLift_symm' depends on axioms: [propext, choice, Quot.sound]

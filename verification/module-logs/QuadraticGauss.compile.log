@@ -1,0 +1,5 @@
+'NaturalClock.character_sum' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.energy_correlation' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.energy_quadratic' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.energy_radical_dichotomy' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.energy_card_iff' depends on axioms: [propext, choice, Quot.sound]

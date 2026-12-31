@@ -1,0 +1,11 @@
+graph/WalshPermutationBlockProduct.lean:100:38: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'NaturalClock.blockRead_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.blockEmbed_ch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseBlockConn_lam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseBlockConn_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseBlockPermutation_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.baseBlock_clock_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NaturalClock.completedBlock_all_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

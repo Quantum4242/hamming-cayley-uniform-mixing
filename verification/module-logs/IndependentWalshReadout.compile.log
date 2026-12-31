@@ -1,0 +1,20 @@
+graph/IndependentWalshReadout.lean:80:28: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.card_prod, ZMod.card, pow_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+graph/IndependentWalshReadout.lean:105:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'NaturalClock.IndependentWalsh.physicalPhase_basis' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.locked_fourier' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.locked_energy' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.locked_residual_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.locked_pure_uniform' depends on axioms: [propext, choice, Quot.sound]

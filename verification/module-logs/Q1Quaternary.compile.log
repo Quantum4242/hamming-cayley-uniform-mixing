@@ -1,0 +1,12 @@
+graph/Q1Quaternary.lean:34:0: warning: automatically included section variable(s) unused in theorem `NaturalClock.survivor_eq_good`:
+  [Fintype ↥C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ↥C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'NaturalClock.low_torsion_eq_of_card' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.survivorSum_eq_good' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.survivorSquare_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.signedCoset_sq_iff' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.quaternary_energy' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.quaternary_Q1' depends on axioms: [propext, choice, Quot.sound]

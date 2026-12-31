@@ -1,0 +1,5 @@
+'CrossBlock.bare_no_torsion' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.phase_augmented' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.corr_augmentation' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.augmented_lock_corr' depends on axioms: [propext, choice, Quot.sound]
+'CrossBlock.augmented_borel_forces_clock' depends on axioms: [propext, choice, Quot.sound]

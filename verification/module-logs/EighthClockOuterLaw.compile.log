@@ -1,0 +1,5 @@
+'EighthClock.pureShift_double' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.pure_odd_probability_shift' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.scaled_row_probability' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.pure_two_clock_outer_iff' depends on axioms: [propext, choice, Quot.sound]
+'EighthClock.pure_odd_borel_outer_iff' depends on axioms: [propext, choice, Quot.sound]

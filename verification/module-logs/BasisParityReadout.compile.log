@@ -1,0 +1,9 @@
+graph/BasisParityReadout.lean:37:33: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx, ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.unique_sector_readout' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.basis_binary_readout' depends on axioms: [propext, choice, Quot.sound]

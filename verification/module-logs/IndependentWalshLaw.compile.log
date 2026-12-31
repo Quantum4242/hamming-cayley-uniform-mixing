@@ -1,0 +1,21 @@
+graph/IndependentWalshLaw.lean:39:18: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+graph/IndependentWalshLaw.lean:40:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+graph/IndependentWalshLaw.lean:40:18: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'NaturalClock.IndependentWalsh.ebit_nonzero' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.nonzero_shift' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.lockCost_bound' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.lockCost_continuous' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.basis_borel_lock' depends on axioms: [propext, choice, Quot.sound]
+'NaturalClock.IndependentWalsh.basis_instant_lock' depends on axioms: [propext, choice, Quot.sound]
