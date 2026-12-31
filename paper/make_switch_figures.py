@@ -27,6 +27,8 @@ plt.rcParams.update({
 ZH = "--zh" in sys.argv
 suffix = "-zh" if ZH else ""
 if ZH:
+    # Draw CFF Noto SC as portable vector glyph paths.
+    plt.rcParams["pdf.fonttype"] = 3
     from figure_font import sc_font
     font_file = sc_font()
     sc_font("Bold")

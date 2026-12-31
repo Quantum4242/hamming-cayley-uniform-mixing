@@ -1,0 +1,19 @@
+K2 {'connected': True, 'n': 2, 'rank': 1, 'primitive_integer': 2, 'blocks': 1, 'min_width': 2, 'gcd_degree': 2, 'orders': [4]}
+C3 {'connected': True, 'n': 3, 'rank': 1, 'primitive_integer': 3, 'blocks': 2, 'min_width': 2, 'gcd_degree': 2, 'orders': [3]}
+C4 {'connected': True, 'n': 4, 'rank': 1, 'primitive_integer': 2, 'blocks': 3, 'min_width': 2, 'gcd_degree': 2, 'orders': [4]}
+C5 {'connected': True, 'n': 5, 'rank': 2, 'primitive_integer': 5, 'blocks': 20, 'min_width': 0, 'gcd_degree': 0, 'orders': []}
+K5 {'connected': True, 'n': 5, 'rank': 2, 'primitive_integer': 5, 'blocks': 4, 'min_width': 2, 'gcd_degree': 2, 'orders': []}
+C4 x K2 {'connected': True, 'n': 8, 'rank': 1, 'primitive_integer': 2, 'blocks': 7, 'min_width': 2, 'gcd_degree': 2, 'orders': [4]}
+K4 {'connected': True, 'n': 4, 'rank': 1, 'primitive_integer': 2, 'blocks': 3, 'min_width': 4, 'gcd_degree': 4, 'orders': [4]}
+PASS rational-fibre checks (integer lattice, no floating point)
+ALL TIME K2 {'connected': True, 'rank_source': 1, 'gcd': '2*x', 'root_count': 1, 'IUM': True}
+ALL TIME C3 {'connected': True, 'rank_source': 1, 'gcd': '2*x + 1', 'root_count': 1, 'IUM': True}
+ALL TIME C4 {'connected': True, 'rank_source': 1, 'gcd': '4*x', 'root_count': 1, 'IUM': True}
+ALL TIME K4 {'connected': True, 'rank_source': 1, 'gcd': '4*x**2', 'root_count': 1, 'IUM': True}
+ALL TIME K5 {'connected': True, 'rank_source': 2, 'gcd': '2*x + 3', 'root_count': 0, 'IUM': False}
+ALL TIME C4 x K2 {'connected': True, 'rank_source': 1, 'gcd': '8*x', 'root_count': 1, 'IUM': True}
+PASS integral-target exact all-time criterion
+NONLINEAR SWITCH none degree 26 {'connected': True, 'rank_source': 1, 'gcd': '64', 'root_count': 0, 'IUM': False}
+NONLINEAR SWITCH one degree 27 {'connected': True, 'rank_source': 1, 'gcd': '64', 'root_count': 0, 'IUM': False}
+NONLINEAR SWITCH two degree 28 {'connected': True, 'rank_source': 1, 'gcd': '128*x**2 - 64', 'root_count': 2, 'IUM': True}
+PASS unrestricted-time nonlinear switch checks

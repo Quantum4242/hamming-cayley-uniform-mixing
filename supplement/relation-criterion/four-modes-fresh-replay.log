@@ -1,0 +1,53 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== RelationTorusFourier ===
+129 RelationTorusFourier.lean
+'RelationKernel.scalar_phase_autocorr' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.product_phase_autocorr' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.phase_prob_mass' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.torus_prob_mass' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.torus_collision_centered' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.torus_collision_uniform_iff' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationDecisionBridge ===
+76 RelationDecisionBridge.lean
+'RelationDecisionBridge.eval_compat' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.timePhase_compat' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.freq_compat' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.every_cayley_ordinary_test' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationApproxBridge ===
+155 RelationApproxBridge.lean
+'RelationDecisionBridge.phase_all_legal' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.full_torus_closure' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.feature_uniform' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.approximate_instant_iff' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.feature_orbit_closure' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.approx_random_closed_hull' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationRandomDecision ===
+124 RelationRandomDecision.lean
+'RelationDecisionBridge.feature_integrable' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.feature_integral_entries' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.cayley_borel_hull' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.every_cayley_random_trace' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationApproxRandom ===
+79 RelationApproxRandom.lean
+'RelationDecisionBridge.feature_weighted' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.approximate_random_iff' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationCompactMixture ===
+78 RelationCompactMixture.lean
+'RelationDecisionBridge.phaseMixture_continuous' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.phase_hull_finite_union' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.phase_hull_compact' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.approximate_random_finite_phase_iff' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationFourModes ===
+55 RelationFourModes.lean
+'RelationDecisionBridge.every_cayley_four_modes' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+Total lines
+  696 total
+Total axiom reports
+27

@@ -13,7 +13,7 @@ The common question is how the input parity relations constrain the observation 
 - Odd-eighth translation: arbitrary Borel observation laws supported on these clocks reduce to two equally weighted times. Rank-one interference is characterized by explicit phase residues; ordinary involution extension in dimension d≥5 reduces to a modulo-four linear system.
 - Arbitrary coupled switch blocks and explicit unweighted infinite families with exact random-time uniformity but no instantaneous uniformity. Such explicit families attain their two-point support minimum.
 
-The stronger moment-count formula, specialized two-block modular simplifications and certain additional density constructions are analytic supplements, not claimed as new machine-certified statements. Previously published general spectral decidability is cited, not counted again. The paper does not claim unrestricted structural classification for every nonlinear Cayley graph (Godsil–Zhan Q2), nor general time rationality (Q4).
+The general joint relation-code criterion for arbitrary finite abelian Cayley graphs is now stated explicitly in Section 1.1. Its four-mode consequences reuse QWM-06; see the [separate certified relation-code supplement](supplement/relation-criterion/README.md). The stronger moment-count formula, specialized two-block modular simplifications and certain additional density constructions are analytic supplements, not claimed as new machine-certified statements. Previously published general spectral decidability is cited, not counted again. The paper does not claim unrestricted structural classification for every nonlinear Cayley graph (Godsil–Zhan Q2), nor general time rationality (Q4).
 
 ## Materials
 
@@ -31,4 +31,6 @@ The independent human researcher and OpenAI ChatGPT collaborated on the research
 - [Verification report](verification/ACCEPTANCE.md) · [Full evidence archive](lean-verification.zip) · [SHA-256](LEAN-SHA256.txt)
 - [Priority and citations](PRIORITY-AUDIT.md) · [Alternative moment-realization proof](INDEPENDENT-MOMENT-REALIZATION.md)
 
-Release v1.0.0 (2026-12-31). The 98 research modules contain 12,512 source lines and 485 standard-only axiom reports. All 148 distributed project modules (including dependencies) passed staged clean compilation and official stock LeanChecker replay with 728 standard-only axiom reports under pinned Lean and Mathlib. Upstream Mathlib objects were reused. This is a preprint and reproducibility release, not journal peer review.
+Manuscript revision (2027-01-01); original release v1.0.0 (2026-12-31) remains frozen. The 98 research modules contain 12,512 source lines and 485 standard-only axiom reports. All 148 distributed project modules (including dependencies) passed staged clean compilation and official stock LeanChecker replay with 728 standard-only axiom reports under pinned Lean and Mathlib. Upstream Mathlib objects were reused. This is a preprint and reproducibility release, not journal peer review.
+
+The revised figure-generation scripts preserve the same graph data and use portable vector glyph outlines for Simplified Chinese. The missing exact-reference dependency `paper/relation_clock.py` is included. The original acceptance evidence remains unchanged.

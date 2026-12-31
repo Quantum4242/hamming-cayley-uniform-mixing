@@ -1,0 +1,14 @@
+FORCED CLOCK (0, 2, 2) {0: 32, 4: 30, 12: 2} theta=2t
+PASS all 63 displacement rows; 4 exceptional odd rows, all other odd blocks zero
+ACTIVE PAIRS {1,6}, {3,4}; inactive {2,5,7}
+0,0 impossible multiplicity= 8 IUM gcd=64
+0,1 UAM-only   multiplicity=16 IUM gcd=64
+0,2 IUM        multiplicity= 8 IUM gcd=128*x**2 - 64
+1,0 UAM-only   multiplicity=16 IUM gcd=64
+1,1 impossible multiplicity=32 IUM gcd=64
+1,2 UAM-only   multiplicity=16 IUM gcd=64
+2,0 IUM        multiplicity= 8 IUM gcd=128*x**2 - 64
+2,1 UAM-only   multiplicity=16 IUM gcd=64
+2,2 impossible multiplicity= 8 IUM gcd=64
+TOTALS {'IUM': 16, 'UAM-only': 64, 'impossible': 48}
+PASS product obstruction: common sign, two nonzero factors imply nonzero correlation

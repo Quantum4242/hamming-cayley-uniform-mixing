@@ -152,7 +152,7 @@ def flow(lang):
     def mark(x,y,t):
         txt(ax,x,y,t,lang,fontsize=8.8,ha='center',va='center',color=line)
     # Vertically aligned shared input.
-    box(2.8,6.25,6.4,.58,L('有限阿贝尔群 $G$、连接集 $S$','Finite abelian group $G$, connection set $S$'),shade,10)
+    box(2.8,6.25,6.4,.58,L('有限阿贝尔群 $G$、连接集 $S$','Abelian group $G$, connections $S$'),shade,10)
     box(2.8,5.17,6.4,.68,L(r'关系码 $K=\ker\pi$ → 双时刻核 $B_K$',r'Relation code $K=\ker\pi$ → kernel $B_K$'),shade,10)
     arrow(6,6.25,5.85)
     box(4.21,4.25,3.58,.55,L('整数谱？','Integral spectrum?'),shade,10)
@@ -161,20 +161,23 @@ def flow(lang):
     seg(6,4.25,6,3.94);seg(3.0,3.94,9.0,3.94)
     arrow(3,3.94,3.57);arrow(9,3.94,3.57)
     mark(2.55,4.06,L('是','Yes'));mark(9.45,4.06,L('否','No'))
-    box(.12,2.73,5.76,.84,L(r'多项式化 $B_K=v(X)^TMv(Y)$'+'\n'+r'指数四：$X=\cos 2t$',
-                               r'Polynomial kernel $B_K=v(X)^TMv(Y)$'+'\n'+r'Exponent four: $X=\cos 2t$'),emphasis,9.7)
-    box(6.12,2.73,5.76,.84,L('一般 Laurent 相位轨道\n调用 QWM-06','General Laurent phase orbit\nUse QWM-06'),shade,9.7)
+    box(.12,2.73,5.76,.84,L(r'实多项式 $B_K(X,Y),\ F_K(X)=B_K(X,X)$'+'\n'+r'$X=\cos t$（指数四可用 $\cos 2t$）',
+                               r'Polynomial $B_K(X,Y)$, $F_K(X)$'+'\n'+r'$X=\cos t$ (exponent four: $\cos 2t$)'),emphasis,9.7)
+    box(6.12,2.73,5.76,.84,L(r'一般 Laurent 相位环面 $\mathbb{T}^r$'+'\n'+r'实际轨道 $z(t)$',r'General Laurent phase torus $\mathbb{T}^r$'+'\n'+r'Physical orbit $z(t)$'),shade,9.7)
     seg(3,2.73,3,2.42);seg(1.51,2.42,4.49,2.42)
     arrow(1.51,2.42,2.05);arrow(4.49,2.42,2.05)
-    box(.12,.69,2.78,1.36,L('瞬时混合\n$Mv(X)=0$\n区间公共根', 'Instantaneous\n$Mv(X)=0$\nCommon root'),emphasis,9.4)
-    box(3.10,.69,2.78,1.36,L('随机时间混合\n'+r'$M\mu=0,\ \mu_0=1$'+'\n区间矩阵半正定','Random time\n'+r'$M\mu=0,\ \mu_0=1$'+'\nInterval moment PSD'),emphasis,9.4)
+    box(.12,.69,2.78,1.36,L('瞬时混合\n$F_K(X)=0$\n区间实根', 'Instantaneous\n$F_K(X)=0$\nReal root'),emphasis,9.4)
+    box(3.10,.69,2.78,1.36,L('随机时间混合\n区间凸矩\n有限概率律','Random time\nConvex moments\nFinite law'),emphasis,9.4)
     arrow(9,2.73,2.05)
-    box(6.12,.69,5.76,1.36,L('近似判定\n精确分支保留算术假设','Approximate decision\nExact branch retains arithmetic hypotheses'),shade,9.7)
+    box(6.12,.69,5.76,1.36,L('近似：环面零点 / 凸包\n精确：复用 QWM-06 算术与凸判定','Approx.: torus zero / convex hull\nExact: reuse QWM-06'),shade,9.7)
     txt(ax,3,.25,L('精确与任意精度近似分别等价','Exact and approximate coincide by mode'),lang,ha='center',va='center',fontsize=8.4,color=line)
     fig.savefig('criterion-flow'+('-zh' if lang=='zh' else '')+'.pdf',bbox_inches='tight',pad_inches=.07)
     plt.close(fig)
 
 if __name__=='__main__':
     for lang in ('en','zh'):
+        # CFF Noto SC outlines avoid invalid CID/TrueType embedding.
+        # Type 3 keeps the glyphs as vector drawing paths.
+        plt.rcParams['pdf.fonttype'] = 3 if lang == 'zh' else 42
         structural(lang);switch(lang);flow(lang)
     print('Verified switch adjacency: 64 vertices, degree 26 / 28, 128 directed matrix entries added.')

@@ -1,0 +1,8 @@
+RelationFourModesLinkedMod.lean:45:12: warning: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+'RelationDecisionBridge.linked_schanuel_rank' depends on axioms: [propext, choice, Quot.sound]
+'RelationDecisionBridge.every_cayley_four_modes_linked' depends on axioms: [propext, choice, Quot.sound]

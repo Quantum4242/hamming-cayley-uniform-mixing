@@ -1,0 +1,74 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== RelationPhaseAnchor ===
+105 RelationPhaseAnchor.lean
+'RelationKernel.fiber_scaled' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.prob_scaled' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.jointCollision_scaled' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.anchorPhase_unit' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.localAmp_gap' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.joint_gap' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.every_cayley_gap_criterion' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.every_cayley_gap_Gram' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationAlgebraicGaps ===
+103 RelationAlgebraicGaps.lean
+'RelationKernel.chi_algebraic' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.localCoeff_coe' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.localCoeff_conj' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.localLambdaCA_coe' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.localLambda_real' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.gapLambda_mem_RA' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.gapReal_coe' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationGapCoordinates ===
+104 RelationGapCoordinates.lean
+'RelationKernel.clear_denominators' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.integral_frequency_coordinates' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.local_gap_coordinates' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationLaurentEval ===
+140 RelationLaurentEval.lean
+'RelationLaurentEval.wordPhase_neg_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.eval_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.caConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.eval_reverse_ca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.wordPhase_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.eval_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.eval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.wordPhase_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.eval_single_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.eval_sum_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationLaurentEval.ca_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationLaurentTable ===
+108 RelationLaurentTable.lean
+'RelationKernel.map_jointTable' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.map_localLaurent' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.map_localLaurentAdj' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.map_collisionLaurent' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.map_probLaurent' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationLaurentPhysical ===
+119 RelationLaurentPhysical.lean
+'RelationKernel.torusAmp_time' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.eval_probLaurent' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.eval_collisionLaurent' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.eval_jointLaurent' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.cayley_laurent_at_time' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.cayley_laurent_two_time' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.every_cayley_laurent' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+=== RelationLaurentReadout ===
+112 RelationLaurentReadout.lean
+'RelationKernel.eval_continuous' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.centered_feature_continuous' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.cayley_laurent_prob' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.centeredLaurent_eval' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.centeredLaurent_actual' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.cayley_laurent_finite_law' depends on axioms: [propext, choice, Quot.sound]
+'RelationKernel.cayley_laurent_nonzero' depends on axioms: [propext, choice, Quot.sound]
+Lean compilation and stock leanchecker exit 0
+Total source lines
+  791 total
+Total axiom reports
+48

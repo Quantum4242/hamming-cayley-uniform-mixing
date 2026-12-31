@@ -4,11 +4,11 @@
 \newtheorem{lemma}[theorem]{Lemma}
 \title{\textbf{Uniform mixing on Hamming quotients and exponent-four Cayley graphs}}
 \author{}
-\date{31 December 2026}
+\date{31 December 2026; revised 1 January 2027}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study structural constraints on the physical observation clocks of ordinary Cayley quantum walks. At the natural clocks of binary, ternary and quaternary Hamming quotients, checking the zero coset suffices; the quaternary single-generator criterion is corrected. For groups of exponent four, two binary Gram matrices govern the odd quarter clocks, and a low-density quotient supplies an all-time classification. Independent parity directions admit a common dyadic Walsh-valuation criterion and a sharp fastest mixing time. With dependent directions, a Walsh permutation criterion gives faster-clock tests, a full classification for even-multiplicity graphs on $\Z_4^3$, and arbitrary-dimensional constructions. At odd eighth clocks, a translation reduces arbitrary random observation laws to two equally weighted times; its combination with rank-one interference yields a linear inverse-design principle for involutions. A separate interacting-block family exhibits exact random mixing and excludes instantaneous mixing at every real time. Main structural endpoints and the ordinary moment-existence theorem are verified in Lean; the stronger moment count and additional extensions are identified as analytic. These results address specified structural classes of nonlinear Cayley graphs, not universal all-time structural classification or general rationality of mixing times.
+We study structural constraints on the physical observation clocks of ordinary Cayley quantum walks. At the natural clocks of binary, ternary and quaternary Hamming quotients, checking the zero coset suffices; the quaternary single-generator criterion is corrected. For groups of exponent four, two binary Gram matrices govern the odd quarter clocks, and a low-density quotient supplies an all-time classification. Independent parity directions admit a common dyadic Walsh-valuation criterion and a sharp fastest mixing time. With dependent directions, a Walsh permutation criterion gives faster-clock tests, a full classification for even-multiplicity graphs on $\Z_4^3$, and arbitrary-dimensional constructions. At odd eighth clocks, a translation reduces arbitrary random observation laws to two equally weighted times; its combination with rank-one interference yields a linear inverse-design principle for involutions. A separate interacting-block family exhibits exact random mixing and excludes instantaneous mixing at every real time. A common relation-code criterion describes both instantaneous and random-time mixing for arbitrary abelian Cayley inputs, and reuses the earlier general spectral decisions. Main structural endpoints and the ordinary moment-existence theorem are verified in Lean; the stronger moment count and additional extensions are identified as analytic. These results address specified structural classes of nonlinear Cayley graphs, not universal all-time structural classification or general rationality of mixing times.
 \end{abstract}
 \section{Setting and contribution}
 For $G$ a finite abelian group of order $n$ and $S=-S\subseteq G\setminus\{0\}$, let $A_{xy}=\mathbf1_{y-x\in S}$, $U(t)=\exp(\ii tA)$, and $M(t)_{xy}=|U(t)_{xy}|^2$. Translation invariance gives $M(t)_{xy}=p_t(y-x)$ with $p_t(g)=|U(t)_{0g}|^2$ and $\sum_g p_t(g)=1$. Instantaneous uniform mixing (IUM) is $M(t)=J/n$ at a positive time. Uniform average mixing (UAM) is the existence of a Borel probability law on observation times, common to all starting vertices, satisfying $\int p_t(g)\dd\mu(t)=1/n$ for every $g$. Arbitrarily accurate versions use entrywise error below each prescribed $\varepsilon>0$; finite random-time laws are allowed in the latter case. Unless otherwise specified, existence uses positive observation times; the all-time and support statements are valid on the real line. Admission of time zero is a separate choice. Neither notion means the Cesaro average of \cite{GodsilAverage}.
@@ -16,6 +16,61 @@ For $G$ a finite abelian group of order $n$ and $S=-S\subseteq G\setminus\{0\}$,
 Godsil and Zhan \cite[Sec.~12]{GodsilZhan} ask whether checking the zero coset is sufficient at natural Hamming clocks (Q1), and for a mixing characterization on nonlinear Cayley graphs over $\Z_q^d$ (Q2). Linearity refers here to scalar closure of $S\cup\{0\}$, rather than the unitary dynamics. Their Q3 concerns integral spectra and Q4 concerns rational multiples of $\pi$ as mixing times. Earlier nonintegral examples \cite{QWM07} are not a contribution of this paper. Mullin's Hamming quotient and weight-enumerator methods \cite{Mullin,Zhan,GodsilZhan}, Fourier and complex Hadamard methods \cite{Chan}, and modern moment methods \cite{CoutinhoGuo,Kang} inform the framework. Cao--Luo \cite[Sec.~2.3]{Cao} already give general abelian Laurent autocorrelations and common-factor necessity. We credit this directly, and cite the withdrawn earlier Cao preprint \cite{CaoEarlier} only for historical context. The general spectral existence problem for finite algebraic Hamiltonians was already addressed in \cite{QWM06}; its theorem applies to every ordinary Cayley adjacency matrix. We do not present that general oracle as a new result. Instead the present paper follows a narrower structural question: which relations in the input connection set force a particular time, and which ensure or prevent flat probabilities at that time? Natural-clock quotient conditions provide the first layer; quarter-clock locking from dependent parity cuts, faster-clock Walsh permutations, and finally interference between distinct low spectral rows provide successive layers for exponent four. All four existence notions in an integral-spectrum class coincide in pairs (instantaneous and its approximation, random-time and its approximation), by compactness, but single-time and random-time feasibility can differ. Q1 is settled in the stated Hamming setting, while Q2 is structurally resolved on the specified classes rather than universally. Godsil--Zhan already construct arbitrarily fast mixing families; the contribution considered here is input-dependent rigidity and classification, including dependent and nonlinear directions, rather than fast-clock existence in isolation. The complement-clock rigidity theorems on regular products form a separate research question.
 
 
+
+\subsection{A general relation-code mixing criterion}\label{sec:relcriterion}
+The structural theorems below specialize a single connection-side criterion that applies to every ordinary finite abelian Cayley graph, not just exponent four. Choose one representative $s_i$ of each inverse orbit in $S$, put $b_i=\operatorname{ord}(s_i)$, and form
+\[
+ H=\prod_i\Z_{b_i},\qquad \pi(h)=\sum_i h_i s_i,\qquad K=\ker\pi .
+\]
+We assume $n>1$ and that $S$ generates $G$; otherwise uniform mixing is impossible between distinct components (the one-vertex case is trivial). The source of $\pi$ is a product of ordinary cycles, with a single edge in each $b_i=2$ factor, so an involution is never counted twice. Its local eigenvalues and shifted Fourier amplitudes are
+\[
+ \ell_i(a)=\begin{cases}(-1)^a& b_i=2,\\2\cos(2\pi a/b_i)& b_i>2,\end{cases}
+ \quad
+ A_i(x;t)=\frac{1}{b_i}\sum_{a\in\Z_{b_i}}
+ e^{\ii t(\ell_i(a)-\ell_i(0))-2\pi\ii ax/b_i}.
+\]
+Use one local four-factor table for a pair of observation times:
+\begin{align*}
+ T_i(r,s,v;t,u)&=\sum_{x\in\Z_{b_i}}
+ A_i(x;t)\overline{A_i(x+r;t)}
+ A_i(x+s;u)\overline{A_i(x+v;u)},\\
+ \bb_K(t,u)&=n\sum_{r,s,v\in K}\prod_i T_i(r_i,s_i,v_i;t,u)-1 .
+\end{align*}
+\begin{theorem}[Joint relation-code criterion]\label{th:relation}
+For all real $t,u$,
+\[
+ \bb_K(t,u)=n\sum_{g\in G}
+       (p_t(g)-1/n)(p_u(g)-1/n).
+\]
+In particular IUM at $t$ holds iff $\bb_K(t,t)=0$. A finite observation law with $w_j\ge0$, $\sum_jw_j=1$, at times $t_j$ is uniformly mixing iff
+\[
+              \sum_{j,l}w_jw_l\bb_K(t_j,t_l)=0.                 \tag{*}
+\]
+More generally a Borel probability law $\mu$ on the chosen time domain works iff
+\[
+ \iint\bb_K(t,u)\dd\mu(t)\dd\mu(u)=0.
+\]
+\end{theorem}
+\begin{proof}
+The source product amplitude pushes forward along $\pi$: up to a scalar phase its value at $g$ is $\sum_{\pi h=g}\prod_i A_i(h_i;t)$. This follows by comparing the character Fourier expansions; each factor's spectrum is evaluated on the restricted character. Four points in one fibre are uniquely an anchor $h$ and three differences in $K$. Expanding $\sum_g p_t(g)p_u(g)$ therefore yields exactly the local table contraction, and the two probabilities each sum to one. The diagonal kernel is a squared Euclidean norm. The weighted quadratic form and its integral analogue are $n$ times the squared norm of the centered averaged probability vector; boundedness justifies the finite sums and the double integral. Translation invariance transfers the test to all matrix entries.
+\end{proof}
+To remove prescribed times, choose a rationally independent real-algebraic basis $\beta_j$ of the integer lattice of local gaps (using the basis of the free abelian group), and write $\ell_i(a)-\ell_i(0)=\sum_j m_{ij}(a)\beta_j$, with $m_{ij}(a)\in\Z$. Replace the exponential by the Laurent monomial $z^{m_i(a)}$ and complex conjugation by coefficient conjugation and variable inversion. This gives a joint Laurent polynomial $B_K(z,z')$ and its diagonal $F_K(z)=B_K(z,z)$ on the unit torus. The same fibre amplitudes give normalized probabilities $p_z$ on the entire torus: on every target character, the source Fourier transform has modulus one. Thus $F_K(z)=n\|p_z-\mathbf1/n\|_2^2$ and the physical clock is $z_j(t)=e^{\ii\beta_jt}$. The four modes reduce to:
+\begin{center}
+\small
+\begin{tabular}{@{}p{.30\linewidth}p{.64\linewidth}@{}}
+\toprule
+Mixing notion & Criterion on the relation-derived readouts\\
+\midrule
+Exact instantaneous & A physical positive-time zero of $F_K$; by \cite{QWM06}, the reciprocal-factor and transverse-root test under its Schanuel-rank arithmetic input.\\
+Exact random-time & Zero in the convex hull of the actual centered readouts, or (*) for a finite positive-time law; the supporting-face decision of \cite{QWM06} uses at most $n$ vertex coordinates.\\
+Arbitrarily accurate instantaneous & $F_K(z)=0$ for some unit-torus point.\\
+Arbitrarily accurate random-time & Zero in the convex hull of the compact torus readouts (at most $n+1$ phase atoms suffice).\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last two equivalences follow unconditionally from density of the positive orbit (Kronecker), continuity and compactness of the phase convex hull. They do not assert that every torus atom is attained at a physical time. For the first two time-independent decisions we reuse the arithmetic and convex machinery of \cite{QWM06}: for instantaneous mixing, there must exist an irreducible Laurent factor of $F_K$ that is reciprocal up to a unit and has a transverse torus zero, with derivative $\sum_j\beta_j z_j\partial_j f\ne0$. In the integral-spectrum case the physical centered readouts and collision diagonal are real polynomials in $\cos t$ by evenness and integer gaps; the instantaneous decision is a root test on $[-1,1]$, and random mixing is a convex moment test on that interval. These integral-spectrum statements require no transcendence input.
+
+This formulation builds the joint invariant from the connection relations and local cyclic tables, with three kernel indices instead of listing all output cosets. It does not promise polynomial time for arbitrary relation kernels or solve the unrestricted all-time structural classification. The general Laurent autocorrelation and factor necessity are credited to Cao--Luo \cite{Cao}; the general Hamiltonian decision theorems to \cite{QWM06}. Our structural results below are concrete reductions of the connection-side test. Figure~\ref{fig:criterion} summarizes this flow. The existing released Lean endpoints \texttt{every\_cayley\_joint\_criterion} and \texttt{every\_cayley\_finite\_law} verify the actual adjacency exponential, including all real times. The graph-to-Laurent and four-mode adapters, with their existing compilation and replay logs, are provided in the \href{https://github.com/Quantum4242/hamming-cayley-uniform-mixing/tree/main/supplement/relation-criterion}{verification supplement}; the exact time-independent steps retain the QWM-06 external arithmetic dependencies and their replay boundaries.
 
 \section{Hamming quotients at natural clocks}
 Let $C\le\Z_q^d$, $q=2,3,4$, have minimum nonzero weight at least three. The natural clocks and relative single-coordinate phases are
@@ -54,6 +109,7 @@ Both generated codes have four words and minimum distance at least three. The ze
 \begin{figure}[!htbp]
 \centering\includegraphics[width=.95\linewidth]{criterion-flow.pdf}
 \caption{The Q2 computational criterion: construct the relation-code kernel, then use real-root and interval-moment tests for integral spectra; the nonintegral branch retains QWM-06 arithmetic hypotheses. The structural theorems below simplify these tests on specific classes, without claiming a universal closed-form classification.}
+\label{fig:criterion}
 \end{figure}
 
 \section{Double Gram test for nonlinear exponent-four connections}
@@ -157,6 +213,7 @@ The source archive separates the mathematical claims, graph endpoints, kernel re
 \toprule
 Result & Verification boundary\\
 \midrule
+Joint relation-code criterion (Sec.~\ref{sec:relcriterion}) & Released graph-to-Gram and finite-law endpoints; archived Laurent and four-mode adapters and external-link evidence provided separately.\\
 Natural-clock zero-coset and double Gram tests; two-count switch (Secs.~2--3 and 7) & Earlier verified physical graph endpoints are reused.\\
 Thin quotients; arbitrary independent directions and sharp fastest clock (Secs.~4--5) & Full IUM and Borel-law endpoints, including the approximation equivalences for independent pure directions and thin quotients; the sharp clock and attaining ordinary graphs are certified.\\
 Dependent Walsh permutation and even multiplicity on $\Z_4^3$ (Sec.~5) & Prescribed-clock graph tests, full real-time and Borel classification in dimension three, and the all-direction full-fibre construction certified.\\
@@ -165,13 +222,13 @@ Moment inverse design (App.~\ref{app:moment}) & Unconditional ordinary subset ex
 \bottomrule
 \end{tabular}
 \end{center}
-The more specialized two-block closed modular expression, sparse and dense padding extensions, and exact moment enumeration are additional analytic results. They are not promoted as machine-checked endpoints. Separate exact regression scripts check the fixed small graphs and their spectral identities; no large-family enumeration is used as a substitute for proof. The verification manifest records theorem names and hashes. All 148 modules (98 new, 46 reused, four adapters) passed staged clean compilation and official LeanChecker replay. Hash-identical dependency-closed modules carried between stages; pinned Lean and Mathlib caches were reused, not independently replayed in full. A machine check certifies the formal statements and is not independent human peer review.
+The more specialized two-block closed modular expression, sparse and dense padding extensions, and exact moment enumeration are additional analytic results. They are not promoted as machine-checked endpoints. Separate exact regression scripts check the fixed small graphs and their spectral identities; no large-family enumeration is used as a substitute for proof. The verification manifest records theorem names and hashes. The original 148 modules (98 new, 46 reused, four adapters) passed staged clean compilation and official LeanChecker replay. This revision keeps that package unchanged. The separately archived 14 relation-code Laurent/decision modules (1,487 lines, 75 standard-only reports) passed fresh compilation and stock LeanChecker replay at their earlier checkpoint. The conditional exact endpoints use \texttt{SchanuelRank}; the earlier external linked endpoint compiled without that local hypothesis and passed module-aware kernel replay. The stock full-private linked replay remains blocked by an import resource limit; see the supplement. The revision does not claim a fresh Lean run. Hash-identical dependency-closed modules carried between stages; pinned Lean and Mathlib caches were reused, not independently replayed in full. A machine check certifies the formal statements and is not independent human peer review.
 
 General finite spectral decidability is credited to \cite{QWM06}; the relation-code joint Laurent contraction is a reusable computational realization, not a second claim of general decidability. The remaining structural obstacle includes dense dependent parity directions without independent or low-density cuts, without an empty-row locking witness, or with higher-rank interfering supports at unrestricted times. This paper does not claim a universal structural answer to Q2 or resolution of general Q4.
 
 \appendix
 \input{moment-en}
 \section*{AI-use statement}
-An independent human researcher and OpenAI ChatGPT collaborated on this research. Models recorded in earlier research include GPT-6.3 Astra. Subsequent ChatGPT-assisted formalization also used independent agent review. The human researcher selected the research direction, objectives and publication requirements. ChatGPT assisted in mathematical exploration, proof development, formalization, exact computation, literature comparison and manuscript preparation. The verification record distinguishes mechanically checked results, analytic deductions and dependency-validation limits.
+An independent human researcher and OpenAI ChatGPT collaborated on this research. Models recorded in the research include GPT-6.3 Astra; the work also used independent AI-assisted proof review. The human researcher selected the research direction, objectives and publication requirements, proposed links between the mixing notions and guided the search for reusable structural methods. ChatGPT assisted in mathematical exploration, proof development, formalization, exact computation, literature comparison and manuscript preparation. The verification record distinguishes mechanically checked results, analytic deductions and dependency-validation limits.
 {\small\setlength{\baselineskip}{10pt}\input{references}}
 \end{document}
